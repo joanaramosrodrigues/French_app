@@ -1,0 +1,2233 @@
+verb,group,tense,person,correct_form
+être,irr,présent,je,suis
+être,irr,présent,tu,es
+être,irr,présent,il/elle/on,est
+être,irr,présent,nous,sommes
+être,irr,présent,vous,êtes
+être,irr,présent,ils/elles,sont
+être,irr,imparfait,je,étais
+être,irr,imparfait,tu,étais
+être,irr,imparfait,il/elle/on,était
+être,irr,imparfait,nous,étions
+être,irr,imparfait,vous,étiez
+être,irr,imparfait,ils/elles,étaient
+être,irr,futur simple,je,serai
+être,irr,futur simple,tu,seras
+être,irr,futur simple,il/elle/on,sera
+être,irr,futur simple,nous,serons
+être,irr,futur simple,vous,serez
+être,irr,futur simple,ils/elles,seront
+être,irr,conditionnel présent,je,serais
+être,irr,conditionnel présent,tu,serais
+être,irr,conditionnel présent,il/elle/on,serait
+être,irr,conditionnel présent,nous,serions
+être,irr,conditionnel présent,vous,seriez
+être,irr,conditionnel présent,ils/elles,seraient
+être,irr,subjonctif présent,je,sois
+être,irr,subjonctif présent,tu,sois
+être,irr,subjonctif présent,il/elle/on,soit
+être,irr,subjonctif présent,nous,soyons
+être,irr,subjonctif présent,vous,soyez
+être,irr,subjonctif présent,ils/elles,soient
+être,irr,passé composé,je,ai été
+être,irr,passé composé,tu,as été
+être,irr,passé composé,il/elle/on,a été
+être,irr,passé composé,nous,avons été
+être,irr,passé composé,vous,avez été
+être,irr,passé composé,ils/elles,ont été
+avoir,irr,présent,je,ai
+avoir,irr,présent,tu,as
+avoir,irr,présent,il/elle/on,a
+avoir,irr,présent,nous,avons
+avoir,irr,présent,vous,avez
+avoir,irr,présent,ils/elles,ont
+avoir,irr,imparfait,je,avais
+avoir,irr,imparfait,tu,avais
+avoir,irr,imparfait,il/elle/on,avait
+avoir,irr,imparfait,nous,avions
+avoir,irr,imparfait,vous,aviez
+avoir,irr,imparfait,ils/elles,avaient
+avoir,irr,futur simple,je,aurai
+avoir,irr,futur simple,tu,auras
+avoir,irr,futur simple,il/elle/on,aura
+avoir,irr,futur simple,nous,aurons
+avoir,irr,futur simple,vous,aurez
+avoir,irr,futur simple,ils/elles,auront
+avoir,irr,conditionnel présent,je,aurais
+avoir,irr,conditionnel présent,tu,aurais
+avoir,irr,conditionnel présent,il/elle/on,aurait
+avoir,irr,conditionnel présent,nous,aurions
+avoir,irr,conditionnel présent,vous,auriez
+avoir,irr,conditionnel présent,ils/elles,auraient
+avoir,irr,subjonctif présent,je,aie
+avoir,irr,subjonctif présent,tu,aies
+avoir,irr,subjonctif présent,il/elle/on,ait
+avoir,irr,subjonctif présent,nous,ayons
+avoir,irr,subjonctif présent,vous,ayez
+avoir,irr,subjonctif présent,ils/elles,aient
+avoir,irr,passé composé,je,ai eu
+avoir,irr,passé composé,tu,as eu
+avoir,irr,passé composé,il/elle/on,a eu
+avoir,irr,passé composé,nous,avons eu
+avoir,irr,passé composé,vous,avez eu
+avoir,irr,passé composé,ils/elles,ont eu
+aller,irr,présent,je,vais
+aller,irr,présent,tu,vas
+aller,irr,présent,il/elle/on,va
+aller,irr,présent,nous,allons
+aller,irr,présent,vous,allez
+aller,irr,présent,ils/elles,vont
+aller,irr,imparfait,je,allais
+aller,irr,imparfait,tu,allais
+aller,irr,imparfait,il/elle/on,allait
+aller,irr,imparfait,nous,allions
+aller,irr,imparfait,vous,alliez
+aller,irr,imparfait,ils/elles,allaient
+aller,irr,futur simple,je,irai
+aller,irr,futur simple,tu,iras
+aller,irr,futur simple,il/elle/on,ira
+aller,irr,futur simple,nous,irons
+aller,irr,futur simple,vous,irez
+aller,irr,futur simple,ils/elles,iront
+aller,irr,conditionnel présent,je,irais
+aller,irr,conditionnel présent,tu,irais
+aller,irr,conditionnel présent,il/elle/on,irait
+aller,irr,conditionnel présent,nous,irions
+aller,irr,conditionnel présent,vous,iriez
+aller,irr,conditionnel présent,ils/elles,iraient
+aller,irr,subjonctif présent,je,aille
+aller,irr,subjonctif présent,tu,ailles
+aller,irr,subjonctif présent,il/elle/on,aille
+aller,irr,subjonctif présent,nous,allions
+aller,irr,subjonctif présent,vous,alliez
+aller,irr,subjonctif présent,ils/elles,aillent
+aller,irr,passé composé,je,suis allé(e)
+aller,irr,passé composé,tu,es allé(e)
+aller,irr,passé composé,il/elle/on,est allé(e)
+aller,irr,passé composé,nous,sommes allé(e)
+aller,irr,passé composé,vous,êtes allé(e)
+aller,irr,passé composé,ils/elles,sont allé(e)
+faire,irr,présent,je,fais
+faire,irr,présent,tu,fais
+faire,irr,présent,il/elle/on,fait
+faire,irr,présent,nous,faisons
+faire,irr,présent,vous,faites
+faire,irr,présent,ils/elles,font
+faire,irr,imparfait,je,faisais
+faire,irr,imparfait,tu,faisais
+faire,irr,imparfait,il/elle/on,faisait
+faire,irr,imparfait,nous,faisions
+faire,irr,imparfait,vous,faisiez
+faire,irr,imparfait,ils/elles,faisaient
+faire,irr,futur simple,je,ferai
+faire,irr,futur simple,tu,feras
+faire,irr,futur simple,il/elle/on,fera
+faire,irr,futur simple,nous,ferons
+faire,irr,futur simple,vous,ferez
+faire,irr,futur simple,ils/elles,feront
+faire,irr,conditionnel présent,je,ferais
+faire,irr,conditionnel présent,tu,ferais
+faire,irr,conditionnel présent,il/elle/on,ferait
+faire,irr,conditionnel présent,nous,ferions
+faire,irr,conditionnel présent,vous,feriez
+faire,irr,conditionnel présent,ils/elles,feraient
+faire,irr,subjonctif présent,je,fasse
+faire,irr,subjonctif présent,tu,fasses
+faire,irr,subjonctif présent,il/elle/on,fasse
+faire,irr,subjonctif présent,nous,fassions
+faire,irr,subjonctif présent,vous,fassiez
+faire,irr,subjonctif présent,ils/elles,fassent
+faire,irr,passé composé,je,ai fait
+faire,irr,passé composé,tu,as fait
+faire,irr,passé composé,il/elle/on,a fait
+faire,irr,passé composé,nous,avons fait
+faire,irr,passé composé,vous,avez fait
+faire,irr,passé composé,ils/elles,ont fait
+pouvoir,irr,présent,je,peux
+pouvoir,irr,présent,tu,peux
+pouvoir,irr,présent,il/elle/on,peut
+pouvoir,irr,présent,nous,pouvons
+pouvoir,irr,présent,vous,pouvez
+pouvoir,irr,présent,ils/elles,peuvent
+pouvoir,irr,imparfait,je,pouvais
+pouvoir,irr,imparfait,tu,pouvais
+pouvoir,irr,imparfait,il/elle/on,pouvait
+pouvoir,irr,imparfait,nous,pouvions
+pouvoir,irr,imparfait,vous,pouviez
+pouvoir,irr,imparfait,ils/elles,pouvaient
+pouvoir,irr,futur simple,je,pourrai
+pouvoir,irr,futur simple,tu,pourras
+pouvoir,irr,futur simple,il/elle/on,pourra
+pouvoir,irr,futur simple,nous,pourrons
+pouvoir,irr,futur simple,vous,pourrez
+pouvoir,irr,futur simple,ils/elles,pourront
+pouvoir,irr,conditionnel présent,je,pourrais
+pouvoir,irr,conditionnel présent,tu,pourrais
+pouvoir,irr,conditionnel présent,il/elle/on,pourrait
+pouvoir,irr,conditionnel présent,nous,pourrions
+pouvoir,irr,conditionnel présent,vous,pourriez
+pouvoir,irr,conditionnel présent,ils/elles,pourraient
+pouvoir,irr,subjonctif présent,je,puisse
+pouvoir,irr,subjonctif présent,tu,puisses
+pouvoir,irr,subjonctif présent,il/elle/on,puisse
+pouvoir,irr,subjonctif présent,nous,puissions
+pouvoir,irr,subjonctif présent,vous,puissiez
+pouvoir,irr,subjonctif présent,ils/elles,puissent
+pouvoir,irr,passé composé,je,ai pu
+pouvoir,irr,passé composé,tu,as pu
+pouvoir,irr,passé composé,il/elle/on,a pu
+pouvoir,irr,passé composé,nous,avons pu
+pouvoir,irr,passé composé,vous,avez pu
+pouvoir,irr,passé composé,ils/elles,ont pu
+vouloir,irr,présent,je,veux
+vouloir,irr,présent,tu,veux
+vouloir,irr,présent,il/elle/on,veut
+vouloir,irr,présent,nous,voulons
+vouloir,irr,présent,vous,voulez
+vouloir,irr,présent,ils/elles,veulent
+vouloir,irr,imparfait,je,voulais
+vouloir,irr,imparfait,tu,voulais
+vouloir,irr,imparfait,il/elle/on,voulait
+vouloir,irr,imparfait,nous,voulions
+vouloir,irr,imparfait,vous,vouliez
+vouloir,irr,imparfait,ils/elles,voulaient
+vouloir,irr,futur simple,je,voudrai
+vouloir,irr,futur simple,tu,voudras
+vouloir,irr,futur simple,il/elle/on,voudra
+vouloir,irr,futur simple,nous,voudrons
+vouloir,irr,futur simple,vous,voudrez
+vouloir,irr,futur simple,ils/elles,voudront
+vouloir,irr,conditionnel présent,je,voudrais
+vouloir,irr,conditionnel présent,tu,voudrais
+vouloir,irr,conditionnel présent,il/elle/on,voudrait
+vouloir,irr,conditionnel présent,nous,voudrions
+vouloir,irr,conditionnel présent,vous,voudriez
+vouloir,irr,conditionnel présent,ils/elles,voudraient
+vouloir,irr,subjonctif présent,je,veuille
+vouloir,irr,subjonctif présent,tu,veuilles
+vouloir,irr,subjonctif présent,il/elle/on,veuille
+vouloir,irr,subjonctif présent,nous,voulions
+vouloir,irr,subjonctif présent,vous,vouliez
+vouloir,irr,subjonctif présent,ils/elles,veuillent
+vouloir,irr,passé composé,je,ai voulu
+vouloir,irr,passé composé,tu,as voulu
+vouloir,irr,passé composé,il/elle/on,a voulu
+vouloir,irr,passé composé,nous,avons voulu
+vouloir,irr,passé composé,vous,avez voulu
+vouloir,irr,passé composé,ils/elles,ont voulu
+devoir,irr,présent,je,dois
+devoir,irr,présent,tu,dois
+devoir,irr,présent,il/elle/on,doit
+devoir,irr,présent,nous,devons
+devoir,irr,présent,vous,devez
+devoir,irr,présent,ils/elles,doivent
+devoir,irr,imparfait,je,devais
+devoir,irr,imparfait,tu,devais
+devoir,irr,imparfait,il/elle/on,devait
+devoir,irr,imparfait,nous,devions
+devoir,irr,imparfait,vous,deviez
+devoir,irr,imparfait,ils/elles,devaient
+devoir,irr,futur simple,je,devrai
+devoir,irr,futur simple,tu,devras
+devoir,irr,futur simple,il/elle/on,devra
+devoir,irr,futur simple,nous,devrons
+devoir,irr,futur simple,vous,devrez
+devoir,irr,futur simple,ils/elles,devront
+devoir,irr,conditionnel présent,je,devrais
+devoir,irr,conditionnel présent,tu,devrais
+devoir,irr,conditionnel présent,il/elle/on,devrait
+devoir,irr,conditionnel présent,nous,devrions
+devoir,irr,conditionnel présent,vous,devriez
+devoir,irr,conditionnel présent,ils/elles,devraient
+devoir,irr,subjonctif présent,je,doive
+devoir,irr,subjonctif présent,tu,doives
+devoir,irr,subjonctif présent,il/elle/on,doive
+devoir,irr,subjonctif présent,nous,devions
+devoir,irr,subjonctif présent,vous,deviez
+devoir,irr,subjonctif présent,ils/elles,doivent
+devoir,irr,passé composé,je,ai dû
+devoir,irr,passé composé,tu,as dû
+devoir,irr,passé composé,il/elle/on,a dû
+devoir,irr,passé composé,nous,avons dû
+devoir,irr,passé composé,vous,avez dû
+devoir,irr,passé composé,ils/elles,ont dû
+savoir,irr,présent,je,sais
+savoir,irr,présent,tu,sais
+savoir,irr,présent,il/elle/on,sait
+savoir,irr,présent,nous,savons
+savoir,irr,présent,vous,savez
+savoir,irr,présent,ils/elles,savent
+savoir,irr,imparfait,je,savais
+savoir,irr,imparfait,tu,savais
+savoir,irr,imparfait,il/elle/on,savait
+savoir,irr,imparfait,nous,savions
+savoir,irr,imparfait,vous,saviez
+savoir,irr,imparfait,ils/elles,savaient
+savoir,irr,futur simple,je,saurai
+savoir,irr,futur simple,tu,sauras
+savoir,irr,futur simple,il/elle/on,saura
+savoir,irr,futur simple,nous,saurons
+savoir,irr,futur simple,vous,saurez
+savoir,irr,futur simple,ils/elles,sauront
+savoir,irr,conditionnel présent,je,saurais
+savoir,irr,conditionnel présent,tu,saurais
+savoir,irr,conditionnel présent,il/elle/on,saurait
+savoir,irr,conditionnel présent,nous,saurions
+savoir,irr,conditionnel présent,vous,sauriez
+savoir,irr,conditionnel présent,ils/elles,sauraient
+savoir,irr,subjonctif présent,je,sache
+savoir,irr,subjonctif présent,tu,saches
+savoir,irr,subjonctif présent,il/elle/on,sache
+savoir,irr,subjonctif présent,nous,sachions
+savoir,irr,subjonctif présent,vous,sachiez
+savoir,irr,subjonctif présent,ils/elles,sachent
+savoir,irr,passé composé,je,ai su
+savoir,irr,passé composé,tu,as su
+savoir,irr,passé composé,il/elle/on,a su
+savoir,irr,passé composé,nous,avons su
+savoir,irr,passé composé,vous,avez su
+savoir,irr,passé composé,ils/elles,ont su
+venir,irr,présent,je,viens
+venir,irr,présent,tu,viens
+venir,irr,présent,il/elle/on,vient
+venir,irr,présent,nous,venons
+venir,irr,présent,vous,venez
+venir,irr,présent,ils/elles,viennent
+venir,irr,imparfait,je,venais
+venir,irr,imparfait,tu,venais
+venir,irr,imparfait,il/elle/on,venait
+venir,irr,imparfait,nous,venions
+venir,irr,imparfait,vous,veniez
+venir,irr,imparfait,ils/elles,venaient
+venir,irr,futur simple,je,viendrai
+venir,irr,futur simple,tu,viendras
+venir,irr,futur simple,il/elle/on,viendra
+venir,irr,futur simple,nous,viendrons
+venir,irr,futur simple,vous,viendrez
+venir,irr,futur simple,ils/elles,viendront
+venir,irr,conditionnel présent,je,viendrais
+venir,irr,conditionnel présent,tu,viendrais
+venir,irr,conditionnel présent,il/elle/on,viendrait
+venir,irr,conditionnel présent,nous,viendrions
+venir,irr,conditionnel présent,vous,viendriez
+venir,irr,conditionnel présent,ils/elles,viendraient
+venir,irr,subjonctif présent,je,vienne
+venir,irr,subjonctif présent,tu,viennes
+venir,irr,subjonctif présent,il/elle/on,vienne
+venir,irr,subjonctif présent,nous,venions
+venir,irr,subjonctif présent,vous,veniez
+venir,irr,subjonctif présent,ils/elles,viennent
+venir,irr,passé composé,je,suis venu(e)
+venir,irr,passé composé,tu,es venu(e)
+venir,irr,passé composé,il/elle/on,est venu(e)
+venir,irr,passé composé,nous,sommes venu(e)
+venir,irr,passé composé,vous,êtes venu(e)
+venir,irr,passé composé,ils/elles,sont venu(e)
+tenir,irr,présent,je,tiens
+tenir,irr,présent,tu,tiens
+tenir,irr,présent,il/elle/on,tient
+tenir,irr,présent,nous,tenons
+tenir,irr,présent,vous,tenez
+tenir,irr,présent,ils/elles,tiennent
+tenir,irr,imparfait,je,tenais
+tenir,irr,imparfait,tu,tenais
+tenir,irr,imparfait,il/elle/on,tenait
+tenir,irr,imparfait,nous,tenions
+tenir,irr,imparfait,vous,teniez
+tenir,irr,imparfait,ils/elles,tenaient
+tenir,irr,futur simple,je,tiendrai
+tenir,irr,futur simple,tu,tiendras
+tenir,irr,futur simple,il/elle/on,tiendra
+tenir,irr,futur simple,nous,tiendrons
+tenir,irr,futur simple,vous,tiendrez
+tenir,irr,futur simple,ils/elles,tiendront
+tenir,irr,conditionnel présent,je,tiendrais
+tenir,irr,conditionnel présent,tu,tiendrais
+tenir,irr,conditionnel présent,il/elle/on,tiendrait
+tenir,irr,conditionnel présent,nous,tiendrions
+tenir,irr,conditionnel présent,vous,tiendriez
+tenir,irr,conditionnel présent,ils/elles,tiendraient
+tenir,irr,subjonctif présent,je,tienne
+tenir,irr,subjonctif présent,tu,tiennes
+tenir,irr,subjonctif présent,il/elle/on,tienne
+tenir,irr,subjonctif présent,nous,tenions
+tenir,irr,subjonctif présent,vous,teniez
+tenir,irr,subjonctif présent,ils/elles,tiennent
+tenir,irr,passé composé,je,ai tenu
+tenir,irr,passé composé,tu,as tenu
+tenir,irr,passé composé,il/elle/on,a tenu
+tenir,irr,passé composé,nous,avons tenu
+tenir,irr,passé composé,vous,avez tenu
+tenir,irr,passé composé,ils/elles,ont tenu
+prendre,irr,présent,je,prends
+prendre,irr,présent,tu,prends
+prendre,irr,présent,il/elle/on,prend
+prendre,irr,présent,nous,prenons
+prendre,irr,présent,vous,prenez
+prendre,irr,présent,ils/elles,prennent
+prendre,irr,imparfait,je,prenais
+prendre,irr,imparfait,tu,prenais
+prendre,irr,imparfait,il/elle/on,prenait
+prendre,irr,imparfait,nous,prenions
+prendre,irr,imparfait,vous,preniez
+prendre,irr,imparfait,ils/elles,prenaient
+prendre,irr,futur simple,je,prendrai
+prendre,irr,futur simple,tu,prendras
+prendre,irr,futur simple,il/elle/on,prendra
+prendre,irr,futur simple,nous,prendrons
+prendre,irr,futur simple,vous,prendrez
+prendre,irr,futur simple,ils/elles,prendront
+prendre,irr,conditionnel présent,je,prendrais
+prendre,irr,conditionnel présent,tu,prendrais
+prendre,irr,conditionnel présent,il/elle/on,prendrait
+prendre,irr,conditionnel présent,nous,prendrions
+prendre,irr,conditionnel présent,vous,prendriez
+prendre,irr,conditionnel présent,ils/elles,prendraient
+prendre,irr,subjonctif présent,je,prenne
+prendre,irr,subjonctif présent,tu,prennes
+prendre,irr,subjonctif présent,il/elle/on,prenne
+prendre,irr,subjonctif présent,nous,prenions
+prendre,irr,subjonctif présent,vous,preniez
+prendre,irr,subjonctif présent,ils/elles,prennent
+prendre,irr,passé composé,je,ai pris
+prendre,irr,passé composé,tu,as pris
+prendre,irr,passé composé,il/elle/on,a pris
+prendre,irr,passé composé,nous,avons pris
+prendre,irr,passé composé,vous,avez pris
+prendre,irr,passé composé,ils/elles,ont pris
+comprendre,irr,présent,je,comprends
+comprendre,irr,présent,tu,comprends
+comprendre,irr,présent,il/elle/on,comprend
+comprendre,irr,présent,nous,comprenons
+comprendre,irr,présent,vous,comprenez
+comprendre,irr,présent,ils/elles,comprennent
+comprendre,irr,imparfait,je,comprenais
+comprendre,irr,imparfait,tu,comprenais
+comprendre,irr,imparfait,il/elle/on,comprenait
+comprendre,irr,imparfait,nous,comprenions
+comprendre,irr,imparfait,vous,compreniez
+comprendre,irr,imparfait,ils/elles,comprenaient
+comprendre,irr,futur simple,je,comprendrai
+comprendre,irr,futur simple,tu,comprendras
+comprendre,irr,futur simple,il/elle/on,comprendra
+comprendre,irr,futur simple,nous,comprendrons
+comprendre,irr,futur simple,vous,comprendrez
+comprendre,irr,futur simple,ils/elles,comprendront
+comprendre,irr,conditionnel présent,je,comprendrais
+comprendre,irr,conditionnel présent,tu,comprendrais
+comprendre,irr,conditionnel présent,il/elle/on,comprendrait
+comprendre,irr,conditionnel présent,nous,comprendrions
+comprendre,irr,conditionnel présent,vous,comprendriez
+comprendre,irr,conditionnel présent,ils/elles,comprendraient
+comprendre,irr,subjonctif présent,je,comprenne
+comprendre,irr,subjonctif présent,tu,comprennes
+comprendre,irr,subjonctif présent,il/elle/on,comprenne
+comprendre,irr,subjonctif présent,nous,comprenions
+comprendre,irr,subjonctif présent,vous,compreniez
+comprendre,irr,subjonctif présent,ils/elles,comprennent
+comprendre,irr,passé composé,je,ai compris
+comprendre,irr,passé composé,tu,as compris
+comprendre,irr,passé composé,il/elle/on,a compris
+comprendre,irr,passé composé,nous,avons compris
+comprendre,irr,passé composé,vous,avez compris
+comprendre,irr,passé composé,ils/elles,ont compris
+mettre,irr,présent,je,mets
+mettre,irr,présent,tu,mets
+mettre,irr,présent,il/elle/on,met
+mettre,irr,présent,nous,mettons
+mettre,irr,présent,vous,mettez
+mettre,irr,présent,ils/elles,mettent
+mettre,irr,imparfait,je,mettais
+mettre,irr,imparfait,tu,mettais
+mettre,irr,imparfait,il/elle/on,mettait
+mettre,irr,imparfait,nous,mettions
+mettre,irr,imparfait,vous,mettiez
+mettre,irr,imparfait,ils/elles,mettaient
+mettre,irr,futur simple,je,mettrai
+mettre,irr,futur simple,tu,mettras
+mettre,irr,futur simple,il/elle/on,mettra
+mettre,irr,futur simple,nous,mettrons
+mettre,irr,futur simple,vous,mettrez
+mettre,irr,futur simple,ils/elles,mettront
+mettre,irr,conditionnel présent,je,mettrais
+mettre,irr,conditionnel présent,tu,mettrais
+mettre,irr,conditionnel présent,il/elle/on,mettrait
+mettre,irr,conditionnel présent,nous,mettrions
+mettre,irr,conditionnel présent,vous,mettriez
+mettre,irr,conditionnel présent,ils/elles,mettraient
+mettre,irr,subjonctif présent,je,mette
+mettre,irr,subjonctif présent,tu,mettes
+mettre,irr,subjonctif présent,il/elle/on,mette
+mettre,irr,subjonctif présent,nous,mettions
+mettre,irr,subjonctif présent,vous,mettiez
+mettre,irr,subjonctif présent,ils/elles,mettent
+mettre,irr,passé composé,je,ai mis
+mettre,irr,passé composé,tu,as mis
+mettre,irr,passé composé,il/elle/on,a mis
+mettre,irr,passé composé,nous,avons mis
+mettre,irr,passé composé,vous,avez mis
+mettre,irr,passé composé,ils/elles,ont mis
+dire,irr,présent,je,dis
+dire,irr,présent,tu,dis
+dire,irr,présent,il/elle/on,dit
+dire,irr,présent,nous,disons
+dire,irr,présent,vous,dites
+dire,irr,présent,ils/elles,disent
+dire,irr,imparfait,je,disais
+dire,irr,imparfait,tu,disais
+dire,irr,imparfait,il/elle/on,disait
+dire,irr,imparfait,nous,disions
+dire,irr,imparfait,vous,disiez
+dire,irr,imparfait,ils/elles,disaient
+dire,irr,futur simple,je,dirai
+dire,irr,futur simple,tu,diras
+dire,irr,futur simple,il/elle/on,dira
+dire,irr,futur simple,nous,dirons
+dire,irr,futur simple,vous,direz
+dire,irr,futur simple,ils/elles,diront
+dire,irr,conditionnel présent,je,dirais
+dire,irr,conditionnel présent,tu,dirais
+dire,irr,conditionnel présent,il/elle/on,dirait
+dire,irr,conditionnel présent,nous,dirions
+dire,irr,conditionnel présent,vous,diriez
+dire,irr,conditionnel présent,ils/elles,diraient
+dire,irr,subjonctif présent,je,dise
+dire,irr,subjonctif présent,tu,dises
+dire,irr,subjonctif présent,il/elle/on,dise
+dire,irr,subjonctif présent,nous,disions
+dire,irr,subjonctif présent,vous,disiez
+dire,irr,subjonctif présent,ils/elles,disent
+dire,irr,passé composé,je,ai dit
+dire,irr,passé composé,tu,as dit
+dire,irr,passé composé,il/elle/on,a dit
+dire,irr,passé composé,nous,avons dit
+dire,irr,passé composé,vous,avez dit
+dire,irr,passé composé,ils/elles,ont dit
+lire,irr,présent,je,lis
+lire,irr,présent,tu,lis
+lire,irr,présent,il/elle/on,lit
+lire,irr,présent,nous,lisons
+lire,irr,présent,vous,lisez
+lire,irr,présent,ils/elles,lisent
+lire,irr,imparfait,je,lisais
+lire,irr,imparfait,tu,lisais
+lire,irr,imparfait,il/elle/on,lisait
+lire,irr,imparfait,nous,lisions
+lire,irr,imparfait,vous,lisiez
+lire,irr,imparfait,ils/elles,lisaient
+lire,irr,futur simple,je,lirai
+lire,irr,futur simple,tu,liras
+lire,irr,futur simple,il/elle/on,lira
+lire,irr,futur simple,nous,lirons
+lire,irr,futur simple,vous,lirez
+lire,irr,futur simple,ils/elles,liront
+lire,irr,conditionnel présent,je,lirais
+lire,irr,conditionnel présent,tu,lirais
+lire,irr,conditionnel présent,il/elle/on,lirait
+lire,irr,conditionnel présent,nous,lirions
+lire,irr,conditionnel présent,vous,liriez
+lire,irr,conditionnel présent,ils/elles,liraient
+lire,irr,subjonctif présent,je,lise
+lire,irr,subjonctif présent,tu,lises
+lire,irr,subjonctif présent,il/elle/on,lise
+lire,irr,subjonctif présent,nous,lisions
+lire,irr,subjonctif présent,vous,lisiez
+lire,irr,subjonctif présent,ils/elles,lisent
+lire,irr,passé composé,je,ai lu
+lire,irr,passé composé,tu,as lu
+lire,irr,passé composé,il/elle/on,a lu
+lire,irr,passé composé,nous,avons lu
+lire,irr,passé composé,vous,avez lu
+lire,irr,passé composé,ils/elles,ont lu
+écrire,irr,présent,je,écris
+écrire,irr,présent,tu,écris
+écrire,irr,présent,il/elle/on,écrit
+écrire,irr,présent,nous,écrivons
+écrire,irr,présent,vous,écrivez
+écrire,irr,présent,ils/elles,écrivent
+écrire,irr,imparfait,je,écrivais
+écrire,irr,imparfait,tu,écrivais
+écrire,irr,imparfait,il/elle/on,écrivait
+écrire,irr,imparfait,nous,écrivions
+écrire,irr,imparfait,vous,écriviez
+écrire,irr,imparfait,ils/elles,écrivaient
+écrire,irr,futur simple,je,écrirai
+écrire,irr,futur simple,tu,écriras
+écrire,irr,futur simple,il/elle/on,écrira
+écrire,irr,futur simple,nous,écrirons
+écrire,irr,futur simple,vous,écrirez
+écrire,irr,futur simple,ils/elles,écriront
+écrire,irr,conditionnel présent,je,écrirais
+écrire,irr,conditionnel présent,tu,écrirais
+écrire,irr,conditionnel présent,il/elle/on,écrirait
+écrire,irr,conditionnel présent,nous,écririons
+écrire,irr,conditionnel présent,vous,écririez
+écrire,irr,conditionnel présent,ils/elles,écriraient
+écrire,irr,subjonctif présent,je,écrive
+écrire,irr,subjonctif présent,tu,écrives
+écrire,irr,subjonctif présent,il/elle/on,écrive
+écrire,irr,subjonctif présent,nous,écrivions
+écrire,irr,subjonctif présent,vous,écriviez
+écrire,irr,subjonctif présent,ils/elles,écrivent
+écrire,irr,passé composé,je,ai écrit
+écrire,irr,passé composé,tu,as écrit
+écrire,irr,passé composé,il/elle/on,a écrit
+écrire,irr,passé composé,nous,avons écrit
+écrire,irr,passé composé,vous,avez écrit
+écrire,irr,passé composé,ils/elles,ont écrit
+voir,irr,présent,je,vois
+voir,irr,présent,tu,vois
+voir,irr,présent,il/elle/on,voit
+voir,irr,présent,nous,voyons
+voir,irr,présent,vous,voyez
+voir,irr,présent,ils/elles,voient
+voir,irr,imparfait,je,voyais
+voir,irr,imparfait,tu,voyais
+voir,irr,imparfait,il/elle/on,voyait
+voir,irr,imparfait,nous,voyions
+voir,irr,imparfait,vous,voyiez
+voir,irr,imparfait,ils/elles,voyaient
+voir,irr,futur simple,je,verrai
+voir,irr,futur simple,tu,verras
+voir,irr,futur simple,il/elle/on,verra
+voir,irr,futur simple,nous,verrons
+voir,irr,futur simple,vous,verrez
+voir,irr,futur simple,ils/elles,verront
+voir,irr,conditionnel présent,je,verrais
+voir,irr,conditionnel présent,tu,verrais
+voir,irr,conditionnel présent,il/elle/on,verrait
+voir,irr,conditionnel présent,nous,verrions
+voir,irr,conditionnel présent,vous,verriez
+voir,irr,conditionnel présent,ils/elles,verraient
+voir,irr,subjonctif présent,je,voie
+voir,irr,subjonctif présent,tu,voies
+voir,irr,subjonctif présent,il/elle/on,voie
+voir,irr,subjonctif présent,nous,voyions
+voir,irr,subjonctif présent,vous,voyiez
+voir,irr,subjonctif présent,ils/elles,voient
+voir,irr,passé composé,je,ai vu
+voir,irr,passé composé,tu,as vu
+voir,irr,passé composé,il/elle/on,a vu
+voir,irr,passé composé,nous,avons vu
+voir,irr,passé composé,vous,avez vu
+voir,irr,passé composé,ils/elles,ont vu
+croire,irr,présent,je,crois
+croire,irr,présent,tu,crois
+croire,irr,présent,il/elle/on,croit
+croire,irr,présent,nous,croyons
+croire,irr,présent,vous,croyez
+croire,irr,présent,ils/elles,croient
+croire,irr,imparfait,je,croyais
+croire,irr,imparfait,tu,croyais
+croire,irr,imparfait,il/elle/on,croyait
+croire,irr,imparfait,nous,croyions
+croire,irr,imparfait,vous,croyiez
+croire,irr,imparfait,ils/elles,croyaient
+croire,irr,futur simple,je,croirai
+croire,irr,futur simple,tu,croiras
+croire,irr,futur simple,il/elle/on,croira
+croire,irr,futur simple,nous,croirons
+croire,irr,futur simple,vous,croirez
+croire,irr,futur simple,ils/elles,croiront
+croire,irr,conditionnel présent,je,croirais
+croire,irr,conditionnel présent,tu,croirais
+croire,irr,conditionnel présent,il/elle/on,croirait
+croire,irr,conditionnel présent,nous,croirions
+croire,irr,conditionnel présent,vous,croiriez
+croire,irr,conditionnel présent,ils/elles,croiraient
+croire,irr,subjonctif présent,je,croie
+croire,irr,subjonctif présent,tu,croies
+croire,irr,subjonctif présent,il/elle/on,croie
+croire,irr,subjonctif présent,nous,croyions
+croire,irr,subjonctif présent,vous,croyiez
+croire,irr,subjonctif présent,ils/elles,croient
+croire,irr,passé composé,je,ai cru
+croire,irr,passé composé,tu,as cru
+croire,irr,passé composé,il/elle/on,a cru
+croire,irr,passé composé,nous,avons cru
+croire,irr,passé composé,vous,avez cru
+croire,irr,passé composé,ils/elles,ont cru
+boire,irr,présent,je,bois
+boire,irr,présent,tu,bois
+boire,irr,présent,il/elle/on,boit
+boire,irr,présent,nous,buvons
+boire,irr,présent,vous,buvez
+boire,irr,présent,ils/elles,boivent
+boire,irr,imparfait,je,buvais
+boire,irr,imparfait,tu,buvais
+boire,irr,imparfait,il/elle/on,buvait
+boire,irr,imparfait,nous,buvions
+boire,irr,imparfait,vous,buviez
+boire,irr,imparfait,ils/elles,buvaient
+boire,irr,futur simple,je,boirai
+boire,irr,futur simple,tu,boiras
+boire,irr,futur simple,il/elle/on,boira
+boire,irr,futur simple,nous,boirons
+boire,irr,futur simple,vous,boirez
+boire,irr,futur simple,ils/elles,boiront
+boire,irr,conditionnel présent,je,boirais
+boire,irr,conditionnel présent,tu,boirais
+boire,irr,conditionnel présent,il/elle/on,boirait
+boire,irr,conditionnel présent,nous,boirions
+boire,irr,conditionnel présent,vous,boiriez
+boire,irr,conditionnel présent,ils/elles,boiraient
+boire,irr,subjonctif présent,je,boive
+boire,irr,subjonctif présent,tu,boives
+boire,irr,subjonctif présent,il/elle/on,boive
+boire,irr,subjonctif présent,nous,buvions
+boire,irr,subjonctif présent,vous,buviez
+boire,irr,subjonctif présent,ils/elles,boivent
+boire,irr,passé composé,je,ai bu
+boire,irr,passé composé,tu,as bu
+boire,irr,passé composé,il/elle/on,a bu
+boire,irr,passé composé,nous,avons bu
+boire,irr,passé composé,vous,avez bu
+boire,irr,passé composé,ils/elles,ont bu
+connaître,irr,présent,je,connais
+connaître,irr,présent,tu,connais
+connaître,irr,présent,il/elle/on,connaît
+connaître,irr,présent,nous,connaissons
+connaître,irr,présent,vous,connaissez
+connaître,irr,présent,ils/elles,connaissent
+connaître,irr,imparfait,je,connaissais
+connaître,irr,imparfait,tu,connaissais
+connaître,irr,imparfait,il/elle/on,connaissait
+connaître,irr,imparfait,nous,connaissions
+connaître,irr,imparfait,vous,connaissiez
+connaître,irr,imparfait,ils/elles,connaissaient
+connaître,irr,futur simple,je,connaîtrai
+connaître,irr,futur simple,tu,connaîtras
+connaître,irr,futur simple,il/elle/on,connaîtra
+connaître,irr,futur simple,nous,connaîtrons
+connaître,irr,futur simple,vous,connaîtrez
+connaître,irr,futur simple,ils/elles,connaîtront
+connaître,irr,conditionnel présent,je,connaîtrais
+connaître,irr,conditionnel présent,tu,connaîtrais
+connaître,irr,conditionnel présent,il/elle/on,connaîtrait
+connaître,irr,conditionnel présent,nous,connaîtrions
+connaître,irr,conditionnel présent,vous,connaîtriez
+connaître,irr,conditionnel présent,ils/elles,connaîtraient
+connaître,irr,subjonctif présent,je,connaisse
+connaître,irr,subjonctif présent,tu,connaisses
+connaître,irr,subjonctif présent,il/elle/on,connaisse
+connaître,irr,subjonctif présent,nous,connaissions
+connaître,irr,subjonctif présent,vous,connaissiez
+connaître,irr,subjonctif présent,ils/elles,connaissent
+connaître,irr,passé composé,je,ai connu
+connaître,irr,passé composé,tu,as connu
+connaître,irr,passé composé,il/elle/on,a connu
+connaître,irr,passé composé,nous,avons connu
+connaître,irr,passé composé,vous,avez connu
+connaître,irr,passé composé,ils/elles,ont connu
+atteindre,irr,présent,je,atteins
+atteindre,irr,présent,tu,atteins
+atteindre,irr,présent,il/elle/on,atteint
+atteindre,irr,présent,nous,atteignons
+atteindre,irr,présent,vous,atteignez
+atteindre,irr,présent,ils/elles,atteignent
+atteindre,irr,imparfait,je,atteignais
+atteindre,irr,imparfait,tu,atteignais
+atteindre,irr,imparfait,il/elle/on,atteignait
+atteindre,irr,imparfait,nous,atteignions
+atteindre,irr,imparfait,vous,atteigniez
+atteindre,irr,imparfait,ils/elles,atteignaient
+atteindre,irr,futur simple,je,atteindrai
+atteindre,irr,futur simple,tu,atteindras
+atteindre,irr,futur simple,il/elle/on,atteindra
+atteindre,irr,futur simple,nous,atteindrons
+atteindre,irr,futur simple,vous,atteindrez
+atteindre,irr,futur simple,ils/elles,atteindront
+atteindre,irr,conditionnel présent,je,atteindrais
+atteindre,irr,conditionnel présent,tu,atteindrais
+atteindre,irr,conditionnel présent,il/elle/on,atteindrait
+atteindre,irr,conditionnel présent,nous,atteindrions
+atteindre,irr,conditionnel présent,vous,atteindriez
+atteindre,irr,conditionnel présent,ils/elles,atteindraient
+atteindre,irr,subjonctif présent,je,atteigne
+atteindre,irr,subjonctif présent,tu,atteignes
+atteindre,irr,subjonctif présent,il/elle/on,atteigne
+atteindre,irr,subjonctif présent,nous,atteignions
+atteindre,irr,subjonctif présent,vous,atteigniez
+atteindre,irr,subjonctif présent,ils/elles,atteignent
+atteindre,irr,passé composé,je,ai atteint
+atteindre,irr,passé composé,tu,as atteint
+atteindre,irr,passé composé,il/elle/on,a atteint
+atteindre,irr,passé composé,nous,avons atteint
+atteindre,irr,passé composé,vous,avez atteint
+atteindre,irr,passé composé,ils/elles,ont atteint
+craindre,irr,présent,je,crains
+craindre,irr,présent,tu,crains
+craindre,irr,présent,il/elle/on,craint
+craindre,irr,présent,nous,craignons
+craindre,irr,présent,vous,craignez
+craindre,irr,présent,ils/elles,craignent
+craindre,irr,imparfait,je,craignais
+craindre,irr,imparfait,tu,craignais
+craindre,irr,imparfait,il/elle/on,craignait
+craindre,irr,imparfait,nous,craignions
+craindre,irr,imparfait,vous,craigniez
+craindre,irr,imparfait,ils/elles,craignaient
+craindre,irr,futur simple,je,craindrai
+craindre,irr,futur simple,tu,craindras
+craindre,irr,futur simple,il/elle/on,craindra
+craindre,irr,futur simple,nous,craindrons
+craindre,irr,futur simple,vous,craindrez
+craindre,irr,futur simple,ils/elles,craindront
+craindre,irr,conditionnel présent,je,craindrais
+craindre,irr,conditionnel présent,tu,craindrais
+craindre,irr,conditionnel présent,il/elle/on,craindrait
+craindre,irr,conditionnel présent,nous,craindrions
+craindre,irr,conditionnel présent,vous,craindriez
+craindre,irr,conditionnel présent,ils/elles,craindraient
+craindre,irr,subjonctif présent,je,craigne
+craindre,irr,subjonctif présent,tu,craignes
+craindre,irr,subjonctif présent,il/elle/on,craigne
+craindre,irr,subjonctif présent,nous,craignions
+craindre,irr,subjonctif présent,vous,craigniez
+craindre,irr,subjonctif présent,ils/elles,craignent
+craindre,irr,passé composé,je,ai craint
+craindre,irr,passé composé,tu,as craint
+craindre,irr,passé composé,il/elle/on,a craint
+craindre,irr,passé composé,nous,avons craint
+craindre,irr,passé composé,vous,avez craint
+craindre,irr,passé composé,ils/elles,ont craint
+ouvrir,irr,présent,je,ouvre
+ouvrir,irr,présent,tu,ouvres
+ouvrir,irr,présent,il/elle/on,ouvre
+ouvrir,irr,présent,nous,ouvrons
+ouvrir,irr,présent,vous,ouvrez
+ouvrir,irr,présent,ils/elles,ouvrent
+ouvrir,irr,imparfait,je,ouvrais
+ouvrir,irr,imparfait,tu,ouvrais
+ouvrir,irr,imparfait,il/elle/on,ouvrait
+ouvrir,irr,imparfait,nous,ouvrions
+ouvrir,irr,imparfait,vous,ouvriez
+ouvrir,irr,imparfait,ils/elles,ouvraient
+ouvrir,irr,futur simple,je,ouvrirai
+ouvrir,irr,futur simple,tu,ouvriras
+ouvrir,irr,futur simple,il/elle/on,ouvrira
+ouvrir,irr,futur simple,nous,ouvrirons
+ouvrir,irr,futur simple,vous,ouvrirez
+ouvrir,irr,futur simple,ils/elles,ouvriront
+ouvrir,irr,conditionnel présent,je,ouvrirais
+ouvrir,irr,conditionnel présent,tu,ouvrirais
+ouvrir,irr,conditionnel présent,il/elle/on,ouvrirait
+ouvrir,irr,conditionnel présent,nous,ouvririons
+ouvrir,irr,conditionnel présent,vous,ouvririez
+ouvrir,irr,conditionnel présent,ils/elles,ouvriraient
+ouvrir,irr,subjonctif présent,je,ouvre
+ouvrir,irr,subjonctif présent,tu,ouvres
+ouvrir,irr,subjonctif présent,il/elle/on,ouvre
+ouvrir,irr,subjonctif présent,nous,ouvrions
+ouvrir,irr,subjonctif présent,vous,ouvriez
+ouvrir,irr,subjonctif présent,ils/elles,ouvrent
+ouvrir,irr,passé composé,je,ai ouvert
+ouvrir,irr,passé composé,tu,as ouvert
+ouvrir,irr,passé composé,il/elle/on,a ouvert
+ouvrir,irr,passé composé,nous,avons ouvert
+ouvrir,irr,passé composé,vous,avez ouvert
+ouvrir,irr,passé composé,ils/elles,ont ouvert
+sortir,irr,présent,je,sors
+sortir,irr,présent,tu,sors
+sortir,irr,présent,il/elle/on,sort
+sortir,irr,présent,nous,sortons
+sortir,irr,présent,vous,sortez
+sortir,irr,présent,ils/elles,sortent
+sortir,irr,imparfait,je,sortais
+sortir,irr,imparfait,tu,sortais
+sortir,irr,imparfait,il/elle/on,sortait
+sortir,irr,imparfait,nous,sortions
+sortir,irr,imparfait,vous,sortiez
+sortir,irr,imparfait,ils/elles,sortaient
+sortir,irr,futur simple,je,sortirai
+sortir,irr,futur simple,tu,sortiras
+sortir,irr,futur simple,il/elle/on,sortira
+sortir,irr,futur simple,nous,sortirons
+sortir,irr,futur simple,vous,sortirez
+sortir,irr,futur simple,ils/elles,sortiront
+sortir,irr,conditionnel présent,je,sortirais
+sortir,irr,conditionnel présent,tu,sortirais
+sortir,irr,conditionnel présent,il/elle/on,sortirait
+sortir,irr,conditionnel présent,nous,sortirions
+sortir,irr,conditionnel présent,vous,sortiriez
+sortir,irr,conditionnel présent,ils/elles,sortiraient
+sortir,irr,subjonctif présent,je,sorte
+sortir,irr,subjonctif présent,tu,sortes
+sortir,irr,subjonctif présent,il/elle/on,sorte
+sortir,irr,subjonctif présent,nous,sortions
+sortir,irr,subjonctif présent,vous,sortiez
+sortir,irr,subjonctif présent,ils/elles,sortent
+sortir,irr,passé composé,je,suis sorti(e)
+sortir,irr,passé composé,tu,es sorti(e)
+sortir,irr,passé composé,il/elle/on,est sorti(e)
+sortir,irr,passé composé,nous,sommes sorti(e)
+sortir,irr,passé composé,vous,êtes sorti(e)
+sortir,irr,passé composé,ils/elles,sont sorti(e)
+partir,irr,présent,je,pars
+partir,irr,présent,tu,pars
+partir,irr,présent,il/elle/on,part
+partir,irr,présent,nous,partons
+partir,irr,présent,vous,partez
+partir,irr,présent,ils/elles,partent
+partir,irr,imparfait,je,partais
+partir,irr,imparfait,tu,partais
+partir,irr,imparfait,il/elle/on,partait
+partir,irr,imparfait,nous,partions
+partir,irr,imparfait,vous,partiez
+partir,irr,imparfait,ils/elles,partaient
+partir,irr,futur simple,je,partirai
+partir,irr,futur simple,tu,partiras
+partir,irr,futur simple,il/elle/on,partira
+partir,irr,futur simple,nous,partirons
+partir,irr,futur simple,vous,partirez
+partir,irr,futur simple,ils/elles,partiront
+partir,irr,conditionnel présent,je,partirais
+partir,irr,conditionnel présent,tu,partirais
+partir,irr,conditionnel présent,il/elle/on,partirait
+partir,irr,conditionnel présent,nous,partirions
+partir,irr,conditionnel présent,vous,partiriez
+partir,irr,conditionnel présent,ils/elles,partiraient
+partir,irr,subjonctif présent,je,parte
+partir,irr,subjonctif présent,tu,partes
+partir,irr,subjonctif présent,il/elle/on,parte
+partir,irr,subjonctif présent,nous,partions
+partir,irr,subjonctif présent,vous,partiez
+partir,irr,subjonctif présent,ils/elles,partent
+partir,irr,passé composé,je,suis parti(e)
+partir,irr,passé composé,tu,es parti(e)
+partir,irr,passé composé,il/elle/on,est parti(e)
+partir,irr,passé composé,nous,sommes parti(e)
+partir,irr,passé composé,vous,êtes parti(e)
+partir,irr,passé composé,ils/elles,sont parti(e)
+suivre,irr,présent,je,suis
+suivre,irr,présent,tu,suis
+suivre,irr,présent,il/elle/on,suit
+suivre,irr,présent,nous,suivons
+suivre,irr,présent,vous,suivez
+suivre,irr,présent,ils/elles,suivent
+suivre,irr,imparfait,je,suivais
+suivre,irr,imparfait,tu,suivais
+suivre,irr,imparfait,il/elle/on,suivait
+suivre,irr,imparfait,nous,suivions
+suivre,irr,imparfait,vous,suiviez
+suivre,irr,imparfait,ils/elles,suivaient
+suivre,irr,futur simple,je,suivrai
+suivre,irr,futur simple,tu,suivras
+suivre,irr,futur simple,il/elle/on,suivra
+suivre,irr,futur simple,nous,suivrons
+suivre,irr,futur simple,vous,suivrez
+suivre,irr,futur simple,ils/elles,suivront
+suivre,irr,conditionnel présent,je,suivrais
+suivre,irr,conditionnel présent,tu,suivrais
+suivre,irr,conditionnel présent,il/elle/on,suivrait
+suivre,irr,conditionnel présent,nous,suivrions
+suivre,irr,conditionnel présent,vous,suivriez
+suivre,irr,conditionnel présent,ils/elles,suivraient
+suivre,irr,subjonctif présent,je,suive
+suivre,irr,subjonctif présent,tu,suives
+suivre,irr,subjonctif présent,il/elle/on,suive
+suivre,irr,subjonctif présent,nous,suivions
+suivre,irr,subjonctif présent,vous,suiviez
+suivre,irr,subjonctif présent,ils/elles,suivent
+suivre,irr,passé composé,je,ai suivi
+suivre,irr,passé composé,tu,as suivi
+suivre,irr,passé composé,il/elle/on,a suivi
+suivre,irr,passé composé,nous,avons suivi
+suivre,irr,passé composé,vous,avez suivi
+suivre,irr,passé composé,ils/elles,ont suivi
+vivre,irr,présent,je,vis
+vivre,irr,présent,tu,vis
+vivre,irr,présent,il/elle/on,vit
+vivre,irr,présent,nous,vivons
+vivre,irr,présent,vous,vivez
+vivre,irr,présent,ils/elles,vivent
+vivre,irr,imparfait,je,vivais
+vivre,irr,imparfait,tu,vivais
+vivre,irr,imparfait,il/elle/on,vivait
+vivre,irr,imparfait,nous,vivions
+vivre,irr,imparfait,vous,viviez
+vivre,irr,imparfait,ils/elles,vivaient
+vivre,irr,futur simple,je,vivrai
+vivre,irr,futur simple,tu,vivras
+vivre,irr,futur simple,il/elle/on,vivra
+vivre,irr,futur simple,nous,vivrons
+vivre,irr,futur simple,vous,vivrez
+vivre,irr,futur simple,ils/elles,vivront
+vivre,irr,conditionnel présent,je,vivrais
+vivre,irr,conditionnel présent,tu,vivrais
+vivre,irr,conditionnel présent,il/elle/on,vivrait
+vivre,irr,conditionnel présent,nous,vivrions
+vivre,irr,conditionnel présent,vous,vivriez
+vivre,irr,conditionnel présent,ils/elles,vivraient
+vivre,irr,subjonctif présent,je,vive
+vivre,irr,subjonctif présent,tu,vives
+vivre,irr,subjonctif présent,il/elle/on,vive
+vivre,irr,subjonctif présent,nous,vivions
+vivre,irr,subjonctif présent,vous,viviez
+vivre,irr,subjonctif présent,ils/elles,vivent
+vivre,irr,passé composé,je,ai vécu
+vivre,irr,passé composé,tu,as vécu
+vivre,irr,passé composé,il/elle/on,a vécu
+vivre,irr,passé composé,nous,avons vécu
+vivre,irr,passé composé,vous,avez vécu
+vivre,irr,passé composé,ils/elles,ont vécu
+conduire,irr,présent,je,conduis
+conduire,irr,présent,tu,conduis
+conduire,irr,présent,il/elle/on,conduit
+conduire,irr,présent,nous,conduisons
+conduire,irr,présent,vous,conduisez
+conduire,irr,présent,ils/elles,conduisent
+conduire,irr,imparfait,je,conduisais
+conduire,irr,imparfait,tu,conduisais
+conduire,irr,imparfait,il/elle/on,conduisait
+conduire,irr,imparfait,nous,conduisions
+conduire,irr,imparfait,vous,conduisiez
+conduire,irr,imparfait,ils/elles,conduisaient
+conduire,irr,futur simple,je,conduirai
+conduire,irr,futur simple,tu,conduiras
+conduire,irr,futur simple,il/elle/on,conduira
+conduire,irr,futur simple,nous,conduirons
+conduire,irr,futur simple,vous,conduirez
+conduire,irr,futur simple,ils/elles,conduiront
+conduire,irr,conditionnel présent,je,conduirais
+conduire,irr,conditionnel présent,tu,conduirais
+conduire,irr,conditionnel présent,il/elle/on,conduirait
+conduire,irr,conditionnel présent,nous,conduirions
+conduire,irr,conditionnel présent,vous,conduiriez
+conduire,irr,conditionnel présent,ils/elles,conduiraient
+conduire,irr,subjonctif présent,je,conduise
+conduire,irr,subjonctif présent,tu,conduises
+conduire,irr,subjonctif présent,il/elle/on,conduise
+conduire,irr,subjonctif présent,nous,conduisions
+conduire,irr,subjonctif présent,vous,conduisiez
+conduire,irr,subjonctif présent,ils/elles,conduisent
+conduire,irr,passé composé,je,ai conduit
+conduire,irr,passé composé,tu,as conduit
+conduire,irr,passé composé,il/elle/on,a conduit
+conduire,irr,passé composé,nous,avons conduit
+conduire,irr,passé composé,vous,avez conduit
+conduire,irr,passé composé,ils/elles,ont conduit
+résoudre,irr,présent,je,résous
+résoudre,irr,présent,tu,résous
+résoudre,irr,présent,il/elle/on,résout
+résoudre,irr,présent,nous,résolvons
+résoudre,irr,présent,vous,résolvez
+résoudre,irr,présent,ils/elles,résolvent
+résoudre,irr,imparfait,je,résolvais
+résoudre,irr,imparfait,tu,résolvais
+résoudre,irr,imparfait,il/elle/on,résolvait
+résoudre,irr,imparfait,nous,résolvions
+résoudre,irr,imparfait,vous,résolviez
+résoudre,irr,imparfait,ils/elles,résolvaient
+résoudre,irr,futur simple,je,résoudrai
+résoudre,irr,futur simple,tu,résoudras
+résoudre,irr,futur simple,il/elle/on,résoudra
+résoudre,irr,futur simple,nous,résoudrons
+résoudre,irr,futur simple,vous,résoudrez
+résoudre,irr,futur simple,ils/elles,résoudront
+résoudre,irr,conditionnel présent,je,résoudrais
+résoudre,irr,conditionnel présent,tu,résoudrais
+résoudre,irr,conditionnel présent,il/elle/on,résoudrait
+résoudre,irr,conditionnel présent,nous,résoudrions
+résoudre,irr,conditionnel présent,vous,résoudriez
+résoudre,irr,conditionnel présent,ils/elles,résoudraient
+résoudre,irr,subjonctif présent,je,résolve
+résoudre,irr,subjonctif présent,tu,résolves
+résoudre,irr,subjonctif présent,il/elle/on,résolve
+résoudre,irr,subjonctif présent,nous,résolvions
+résoudre,irr,subjonctif présent,vous,résolviez
+résoudre,irr,subjonctif présent,ils/elles,résolvent
+résoudre,irr,passé composé,je,ai résolu
+résoudre,irr,passé composé,tu,as résolu
+résoudre,irr,passé composé,il/elle/on,a résolu
+résoudre,irr,passé composé,nous,avons résolu
+résoudre,irr,passé composé,vous,avez résolu
+résoudre,irr,passé composé,ils/elles,ont résolu
+rejoindre,irr,présent,je,rejoins
+rejoindre,irr,présent,tu,rejoins
+rejoindre,irr,présent,il/elle/on,rejoint
+rejoindre,irr,présent,nous,rejoignons
+rejoindre,irr,présent,vous,rejoignez
+rejoindre,irr,présent,ils/elles,rejoignent
+rejoindre,irr,imparfait,je,rejoignais
+rejoindre,irr,imparfait,tu,rejoignais
+rejoindre,irr,imparfait,il/elle/on,rejoignait
+rejoindre,irr,imparfait,nous,rejoignions
+rejoindre,irr,imparfait,vous,rejoigniez
+rejoindre,irr,imparfait,ils/elles,rejoignaient
+rejoindre,irr,futur simple,je,rejoindrai
+rejoindre,irr,futur simple,tu,rejoindras
+rejoindre,irr,futur simple,il/elle/on,rejoindra
+rejoindre,irr,futur simple,nous,rejoindrons
+rejoindre,irr,futur simple,vous,rejoindrez
+rejoindre,irr,futur simple,ils/elles,rejoindront
+rejoindre,irr,conditionnel présent,je,rejoindrais
+rejoindre,irr,conditionnel présent,tu,rejoindrais
+rejoindre,irr,conditionnel présent,il/elle/on,rejoindrait
+rejoindre,irr,conditionnel présent,nous,rejoindrions
+rejoindre,irr,conditionnel présent,vous,rejoindriez
+rejoindre,irr,conditionnel présent,ils/elles,rejoindraient
+rejoindre,irr,subjonctif présent,je,rejoigne
+rejoindre,irr,subjonctif présent,tu,rejoignes
+rejoindre,irr,subjonctif présent,il/elle/on,rejoigne
+rejoindre,irr,subjonctif présent,nous,rejoignions
+rejoindre,irr,subjonctif présent,vous,rejoigniez
+rejoindre,irr,subjonctif présent,ils/elles,rejoignent
+rejoindre,irr,passé composé,je,ai rejoint
+rejoindre,irr,passé composé,tu,as rejoint
+rejoindre,irr,passé composé,il/elle/on,a rejoint
+rejoindre,irr,passé composé,nous,avons rejoint
+rejoindre,irr,passé composé,vous,avez rejoint
+rejoindre,irr,passé composé,ils/elles,ont rejoint
+parler,er,présent,je,parle
+parler,er,présent,tu,parles
+parler,er,présent,il/elle/on,parle
+parler,er,présent,nous,parlons
+parler,er,présent,vous,parlez
+parler,er,présent,ils/elles,parlent
+parler,er,imparfait,je,parlais
+parler,er,imparfait,tu,parlais
+parler,er,imparfait,il/elle/on,parlait
+parler,er,imparfait,nous,parlions
+parler,er,imparfait,vous,parliez
+parler,er,imparfait,ils/elles,parlaient
+parler,er,futur simple,je,parlerai
+parler,er,futur simple,tu,parleras
+parler,er,futur simple,il/elle/on,parlera
+parler,er,futur simple,nous,parlerons
+parler,er,futur simple,vous,parlerez
+parler,er,futur simple,ils/elles,parleront
+parler,er,conditionnel présent,je,parlerais
+parler,er,conditionnel présent,tu,parlerais
+parler,er,conditionnel présent,il/elle/on,parlerait
+parler,er,conditionnel présent,nous,parlerions
+parler,er,conditionnel présent,vous,parleriez
+parler,er,conditionnel présent,ils/elles,parleraient
+parler,er,subjonctif présent,je,parle
+parler,er,subjonctif présent,tu,parles
+parler,er,subjonctif présent,il/elle/on,parle
+parler,er,subjonctif présent,nous,parlions
+parler,er,subjonctif présent,vous,parliez
+parler,er,subjonctif présent,ils/elles,parlent
+parler,er,passé composé,je,ai parlé
+parler,er,passé composé,tu,as parlé
+parler,er,passé composé,il/elle/on,a parlé
+parler,er,passé composé,nous,avons parlé
+parler,er,passé composé,vous,avez parlé
+parler,er,passé composé,ils/elles,ont parlé
+aimer,er,présent,je,aime
+aimer,er,présent,tu,aimes
+aimer,er,présent,il/elle/on,aime
+aimer,er,présent,nous,aimons
+aimer,er,présent,vous,aimez
+aimer,er,présent,ils/elles,aiment
+aimer,er,imparfait,je,aimais
+aimer,er,imparfait,tu,aimais
+aimer,er,imparfait,il/elle/on,aimait
+aimer,er,imparfait,nous,aimions
+aimer,er,imparfait,vous,aimiez
+aimer,er,imparfait,ils/elles,aimaient
+aimer,er,futur simple,je,aimerai
+aimer,er,futur simple,tu,aimeras
+aimer,er,futur simple,il/elle/on,aimera
+aimer,er,futur simple,nous,aimerons
+aimer,er,futur simple,vous,aimerez
+aimer,er,futur simple,ils/elles,aimeront
+aimer,er,conditionnel présent,je,aimerais
+aimer,er,conditionnel présent,tu,aimerais
+aimer,er,conditionnel présent,il/elle/on,aimerait
+aimer,er,conditionnel présent,nous,aimerions
+aimer,er,conditionnel présent,vous,aimeriez
+aimer,er,conditionnel présent,ils/elles,aimeraient
+aimer,er,subjonctif présent,je,aime
+aimer,er,subjonctif présent,tu,aimes
+aimer,er,subjonctif présent,il/elle/on,aime
+aimer,er,subjonctif présent,nous,aimions
+aimer,er,subjonctif présent,vous,aimiez
+aimer,er,subjonctif présent,ils/elles,aiment
+aimer,er,passé composé,je,ai aimé
+aimer,er,passé composé,tu,as aimé
+aimer,er,passé composé,il/elle/on,a aimé
+aimer,er,passé composé,nous,avons aimé
+aimer,er,passé composé,vous,avez aimé
+aimer,er,passé composé,ils/elles,ont aimé
+penser,er,présent,je,pense
+penser,er,présent,tu,penses
+penser,er,présent,il/elle/on,pense
+penser,er,présent,nous,pensons
+penser,er,présent,vous,pensez
+penser,er,présent,ils/elles,pensent
+penser,er,imparfait,je,pensais
+penser,er,imparfait,tu,pensais
+penser,er,imparfait,il/elle/on,pensait
+penser,er,imparfait,nous,pensions
+penser,er,imparfait,vous,pensiez
+penser,er,imparfait,ils/elles,pensaient
+penser,er,futur simple,je,penserai
+penser,er,futur simple,tu,penseras
+penser,er,futur simple,il/elle/on,pensera
+penser,er,futur simple,nous,penserons
+penser,er,futur simple,vous,penserez
+penser,er,futur simple,ils/elles,penseront
+penser,er,conditionnel présent,je,penserais
+penser,er,conditionnel présent,tu,penserais
+penser,er,conditionnel présent,il/elle/on,penserait
+penser,er,conditionnel présent,nous,penserions
+penser,er,conditionnel présent,vous,penseriez
+penser,er,conditionnel présent,ils/elles,penseraient
+penser,er,subjonctif présent,je,pense
+penser,er,subjonctif présent,tu,penses
+penser,er,subjonctif présent,il/elle/on,pense
+penser,er,subjonctif présent,nous,pensions
+penser,er,subjonctif présent,vous,pensiez
+penser,er,subjonctif présent,ils/elles,pensent
+penser,er,passé composé,je,ai pensé
+penser,er,passé composé,tu,as pensé
+penser,er,passé composé,il/elle/on,a pensé
+penser,er,passé composé,nous,avons pensé
+penser,er,passé composé,vous,avez pensé
+penser,er,passé composé,ils/elles,ont pensé
+montrer,er,présent,je,montre
+montrer,er,présent,tu,montres
+montrer,er,présent,il/elle/on,montre
+montrer,er,présent,nous,montrons
+montrer,er,présent,vous,montrez
+montrer,er,présent,ils/elles,montrent
+montrer,er,imparfait,je,montrais
+montrer,er,imparfait,tu,montrais
+montrer,er,imparfait,il/elle/on,montrait
+montrer,er,imparfait,nous,montrions
+montrer,er,imparfait,vous,montriez
+montrer,er,imparfait,ils/elles,montraient
+montrer,er,futur simple,je,montrerai
+montrer,er,futur simple,tu,montreras
+montrer,er,futur simple,il/elle/on,montrera
+montrer,er,futur simple,nous,montrerons
+montrer,er,futur simple,vous,montrerez
+montrer,er,futur simple,ils/elles,montreront
+montrer,er,conditionnel présent,je,montrerais
+montrer,er,conditionnel présent,tu,montrerais
+montrer,er,conditionnel présent,il/elle/on,montrerait
+montrer,er,conditionnel présent,nous,montrerions
+montrer,er,conditionnel présent,vous,montreriez
+montrer,er,conditionnel présent,ils/elles,montreraient
+montrer,er,subjonctif présent,je,montre
+montrer,er,subjonctif présent,tu,montres
+montrer,er,subjonctif présent,il/elle/on,montre
+montrer,er,subjonctif présent,nous,montrions
+montrer,er,subjonctif présent,vous,montriez
+montrer,er,subjonctif présent,ils/elles,montrent
+montrer,er,passé composé,je,ai montré
+montrer,er,passé composé,tu,as montré
+montrer,er,passé composé,il/elle/on,a montré
+montrer,er,passé composé,nous,avons montré
+montrer,er,passé composé,vous,avez montré
+montrer,er,passé composé,ils/elles,ont montré
+expliquer,er,présent,je,explique
+expliquer,er,présent,tu,expliques
+expliquer,er,présent,il/elle/on,explique
+expliquer,er,présent,nous,expliquons
+expliquer,er,présent,vous,expliquez
+expliquer,er,présent,ils/elles,expliquent
+expliquer,er,imparfait,je,expliquais
+expliquer,er,imparfait,tu,expliquais
+expliquer,er,imparfait,il/elle/on,expliquait
+expliquer,er,imparfait,nous,expliquions
+expliquer,er,imparfait,vous,expliquiez
+expliquer,er,imparfait,ils/elles,expliquaient
+expliquer,er,futur simple,je,expliquerai
+expliquer,er,futur simple,tu,expliqueras
+expliquer,er,futur simple,il/elle/on,expliquera
+expliquer,er,futur simple,nous,expliquerons
+expliquer,er,futur simple,vous,expliquerez
+expliquer,er,futur simple,ils/elles,expliqueront
+expliquer,er,conditionnel présent,je,expliquerais
+expliquer,er,conditionnel présent,tu,expliquerais
+expliquer,er,conditionnel présent,il/elle/on,expliquerait
+expliquer,er,conditionnel présent,nous,expliquerions
+expliquer,er,conditionnel présent,vous,expliqueriez
+expliquer,er,conditionnel présent,ils/elles,expliqueraient
+expliquer,er,subjonctif présent,je,explique
+expliquer,er,subjonctif présent,tu,expliques
+expliquer,er,subjonctif présent,il/elle/on,explique
+expliquer,er,subjonctif présent,nous,expliquions
+expliquer,er,subjonctif présent,vous,expliquiez
+expliquer,er,subjonctif présent,ils/elles,expliquent
+expliquer,er,passé composé,je,ai expliqué
+expliquer,er,passé composé,tu,as expliqué
+expliquer,er,passé composé,il/elle/on,a expliqué
+expliquer,er,passé composé,nous,avons expliqué
+expliquer,er,passé composé,vous,avez expliqué
+expliquer,er,passé composé,ils/elles,ont expliqué
+continuer,er,présent,je,continue
+continuer,er,présent,tu,continues
+continuer,er,présent,il/elle/on,continue
+continuer,er,présent,nous,continuons
+continuer,er,présent,vous,continuez
+continuer,er,présent,ils/elles,continuent
+continuer,er,imparfait,je,continuais
+continuer,er,imparfait,tu,continuais
+continuer,er,imparfait,il/elle/on,continuait
+continuer,er,imparfait,nous,continuions
+continuer,er,imparfait,vous,continuiez
+continuer,er,imparfait,ils/elles,continuaient
+continuer,er,futur simple,je,continuerai
+continuer,er,futur simple,tu,continueras
+continuer,er,futur simple,il/elle/on,continuera
+continuer,er,futur simple,nous,continuerons
+continuer,er,futur simple,vous,continuerez
+continuer,er,futur simple,ils/elles,continueront
+continuer,er,conditionnel présent,je,continuerais
+continuer,er,conditionnel présent,tu,continuerais
+continuer,er,conditionnel présent,il/elle/on,continuerait
+continuer,er,conditionnel présent,nous,continuerions
+continuer,er,conditionnel présent,vous,continueriez
+continuer,er,conditionnel présent,ils/elles,continueraient
+continuer,er,subjonctif présent,je,continue
+continuer,er,subjonctif présent,tu,continues
+continuer,er,subjonctif présent,il/elle/on,continue
+continuer,er,subjonctif présent,nous,continuions
+continuer,er,subjonctif présent,vous,continuiez
+continuer,er,subjonctif présent,ils/elles,continuent
+continuer,er,passé composé,je,ai continué
+continuer,er,passé composé,tu,as continué
+continuer,er,passé composé,il/elle/on,a continué
+continuer,er,passé composé,nous,avons continué
+continuer,er,passé composé,vous,avez continué
+continuer,er,passé composé,ils/elles,ont continué
+proposer,er,présent,je,propose
+proposer,er,présent,tu,proposes
+proposer,er,présent,il/elle/on,propose
+proposer,er,présent,nous,proposons
+proposer,er,présent,vous,proposez
+proposer,er,présent,ils/elles,proposent
+proposer,er,imparfait,je,proposais
+proposer,er,imparfait,tu,proposais
+proposer,er,imparfait,il/elle/on,proposait
+proposer,er,imparfait,nous,proposions
+proposer,er,imparfait,vous,proposiez
+proposer,er,imparfait,ils/elles,proposaient
+proposer,er,futur simple,je,proposerai
+proposer,er,futur simple,tu,proposeras
+proposer,er,futur simple,il/elle/on,proposera
+proposer,er,futur simple,nous,proposerons
+proposer,er,futur simple,vous,proposerez
+proposer,er,futur simple,ils/elles,proposeront
+proposer,er,conditionnel présent,je,proposerais
+proposer,er,conditionnel présent,tu,proposerais
+proposer,er,conditionnel présent,il/elle/on,proposerait
+proposer,er,conditionnel présent,nous,proposerions
+proposer,er,conditionnel présent,vous,proposeriez
+proposer,er,conditionnel présent,ils/elles,proposeraient
+proposer,er,subjonctif présent,je,propose
+proposer,er,subjonctif présent,tu,proposes
+proposer,er,subjonctif présent,il/elle/on,propose
+proposer,er,subjonctif présent,nous,proposions
+proposer,er,subjonctif présent,vous,proposiez
+proposer,er,subjonctif présent,ils/elles,proposent
+proposer,er,passé composé,je,ai proposé
+proposer,er,passé composé,tu,as proposé
+proposer,er,passé composé,il/elle/on,a proposé
+proposer,er,passé composé,nous,avons proposé
+proposer,er,passé composé,vous,avez proposé
+proposer,er,passé composé,ils/elles,ont proposé
+développer,er,présent,je,développe
+développer,er,présent,tu,développes
+développer,er,présent,il/elle/on,développe
+développer,er,présent,nous,développons
+développer,er,présent,vous,développez
+développer,er,présent,ils/elles,développent
+développer,er,imparfait,je,développais
+développer,er,imparfait,tu,développais
+développer,er,imparfait,il/elle/on,développait
+développer,er,imparfait,nous,développions
+développer,er,imparfait,vous,développiez
+développer,er,imparfait,ils/elles,développaient
+développer,er,futur simple,je,développerai
+développer,er,futur simple,tu,développeras
+développer,er,futur simple,il/elle/on,développera
+développer,er,futur simple,nous,développerons
+développer,er,futur simple,vous,développerez
+développer,er,futur simple,ils/elles,développeront
+développer,er,conditionnel présent,je,développerais
+développer,er,conditionnel présent,tu,développerais
+développer,er,conditionnel présent,il/elle/on,développerait
+développer,er,conditionnel présent,nous,développerions
+développer,er,conditionnel présent,vous,développeriez
+développer,er,conditionnel présent,ils/elles,développeraient
+développer,er,subjonctif présent,je,développe
+développer,er,subjonctif présent,tu,développes
+développer,er,subjonctif présent,il/elle/on,développe
+développer,er,subjonctif présent,nous,développions
+développer,er,subjonctif présent,vous,développiez
+développer,er,subjonctif présent,ils/elles,développent
+développer,er,passé composé,je,ai développé
+développer,er,passé composé,tu,as développé
+développer,er,passé composé,il/elle/on,a développé
+développer,er,passé composé,nous,avons développé
+développer,er,passé composé,vous,avez développé
+développer,er,passé composé,ils/elles,ont développé
+chercher,er,présent,je,cherche
+chercher,er,présent,tu,cherches
+chercher,er,présent,il/elle/on,cherche
+chercher,er,présent,nous,cherchons
+chercher,er,présent,vous,cherchez
+chercher,er,présent,ils/elles,cherchent
+chercher,er,imparfait,je,cherchais
+chercher,er,imparfait,tu,cherchais
+chercher,er,imparfait,il/elle/on,cherchait
+chercher,er,imparfait,nous,cherchions
+chercher,er,imparfait,vous,cherchiez
+chercher,er,imparfait,ils/elles,cherchaient
+chercher,er,futur simple,je,chercherai
+chercher,er,futur simple,tu,chercheras
+chercher,er,futur simple,il/elle/on,cherchera
+chercher,er,futur simple,nous,chercherons
+chercher,er,futur simple,vous,chercherez
+chercher,er,futur simple,ils/elles,chercheront
+chercher,er,conditionnel présent,je,chercherais
+chercher,er,conditionnel présent,tu,chercherais
+chercher,er,conditionnel présent,il/elle/on,chercherait
+chercher,er,conditionnel présent,nous,chercherions
+chercher,er,conditionnel présent,vous,chercheriez
+chercher,er,conditionnel présent,ils/elles,chercheraient
+chercher,er,subjonctif présent,je,cherche
+chercher,er,subjonctif présent,tu,cherches
+chercher,er,subjonctif présent,il/elle/on,cherche
+chercher,er,subjonctif présent,nous,cherchions
+chercher,er,subjonctif présent,vous,cherchiez
+chercher,er,subjonctif présent,ils/elles,cherchent
+chercher,er,passé composé,je,ai cherché
+chercher,er,passé composé,tu,as cherché
+chercher,er,passé composé,il/elle/on,a cherché
+chercher,er,passé composé,nous,avons cherché
+chercher,er,passé composé,vous,avez cherché
+chercher,er,passé composé,ils/elles,ont cherché
+décider,er,présent,je,décide
+décider,er,présent,tu,décides
+décider,er,présent,il/elle/on,décide
+décider,er,présent,nous,décidons
+décider,er,présent,vous,décidez
+décider,er,présent,ils/elles,décident
+décider,er,imparfait,je,décidais
+décider,er,imparfait,tu,décidais
+décider,er,imparfait,il/elle/on,décidait
+décider,er,imparfait,nous,décidions
+décider,er,imparfait,vous,décidiez
+décider,er,imparfait,ils/elles,décidaient
+décider,er,futur simple,je,déciderai
+décider,er,futur simple,tu,décideras
+décider,er,futur simple,il/elle/on,décidera
+décider,er,futur simple,nous,déciderons
+décider,er,futur simple,vous,déciderez
+décider,er,futur simple,ils/elles,décideront
+décider,er,conditionnel présent,je,déciderais
+décider,er,conditionnel présent,tu,déciderais
+décider,er,conditionnel présent,il/elle/on,déciderait
+décider,er,conditionnel présent,nous,déciderions
+décider,er,conditionnel présent,vous,décideriez
+décider,er,conditionnel présent,ils/elles,décideraient
+décider,er,subjonctif présent,je,décide
+décider,er,subjonctif présent,tu,décides
+décider,er,subjonctif présent,il/elle/on,décide
+décider,er,subjonctif présent,nous,décidions
+décider,er,subjonctif présent,vous,décidiez
+décider,er,subjonctif présent,ils/elles,décident
+décider,er,passé composé,je,ai décidé
+décider,er,passé composé,tu,as décidé
+décider,er,passé composé,il/elle/on,a décidé
+décider,er,passé composé,nous,avons décidé
+décider,er,passé composé,vous,avez décidé
+décider,er,passé composé,ils/elles,ont décidé
+refuser,er,présent,je,refuse
+refuser,er,présent,tu,refuses
+refuser,er,présent,il/elle/on,refuse
+refuser,er,présent,nous,refusons
+refuser,er,présent,vous,refusez
+refuser,er,présent,ils/elles,refusent
+refuser,er,imparfait,je,refusais
+refuser,er,imparfait,tu,refusais
+refuser,er,imparfait,il/elle/on,refusait
+refuser,er,imparfait,nous,refusions
+refuser,er,imparfait,vous,refusiez
+refuser,er,imparfait,ils/elles,refusaient
+refuser,er,futur simple,je,refuserai
+refuser,er,futur simple,tu,refuseras
+refuser,er,futur simple,il/elle/on,refusera
+refuser,er,futur simple,nous,refuserons
+refuser,er,futur simple,vous,refuserez
+refuser,er,futur simple,ils/elles,refuseront
+refuser,er,conditionnel présent,je,refuserais
+refuser,er,conditionnel présent,tu,refuserais
+refuser,er,conditionnel présent,il/elle/on,refuserait
+refuser,er,conditionnel présent,nous,refuserions
+refuser,er,conditionnel présent,vous,refuseriez
+refuser,er,conditionnel présent,ils/elles,refuseraient
+refuser,er,subjonctif présent,je,refuse
+refuser,er,subjonctif présent,tu,refuses
+refuser,er,subjonctif présent,il/elle/on,refuse
+refuser,er,subjonctif présent,nous,refusions
+refuser,er,subjonctif présent,vous,refusiez
+refuser,er,subjonctif présent,ils/elles,refusent
+refuser,er,passé composé,je,ai refusé
+refuser,er,passé composé,tu,as refusé
+refuser,er,passé composé,il/elle/on,a refusé
+refuser,er,passé composé,nous,avons refusé
+refuser,er,passé composé,vous,avez refusé
+refuser,er,passé composé,ils/elles,ont refusé
+accepter,er,présent,je,accepte
+accepter,er,présent,tu,acceptes
+accepter,er,présent,il/elle/on,accepte
+accepter,er,présent,nous,acceptons
+accepter,er,présent,vous,acceptez
+accepter,er,présent,ils/elles,acceptent
+accepter,er,imparfait,je,acceptais
+accepter,er,imparfait,tu,acceptais
+accepter,er,imparfait,il/elle/on,acceptait
+accepter,er,imparfait,nous,acceptions
+accepter,er,imparfait,vous,acceptiez
+accepter,er,imparfait,ils/elles,acceptaient
+accepter,er,futur simple,je,accepterai
+accepter,er,futur simple,tu,accepteras
+accepter,er,futur simple,il/elle/on,acceptera
+accepter,er,futur simple,nous,accepterons
+accepter,er,futur simple,vous,accepterez
+accepter,er,futur simple,ils/elles,accepteront
+accepter,er,conditionnel présent,je,accepterais
+accepter,er,conditionnel présent,tu,accepterais
+accepter,er,conditionnel présent,il/elle/on,accepterait
+accepter,er,conditionnel présent,nous,accepterions
+accepter,er,conditionnel présent,vous,accepteriez
+accepter,er,conditionnel présent,ils/elles,accepteraient
+accepter,er,subjonctif présent,je,accepte
+accepter,er,subjonctif présent,tu,acceptes
+accepter,er,subjonctif présent,il/elle/on,accepte
+accepter,er,subjonctif présent,nous,acceptions
+accepter,er,subjonctif présent,vous,acceptiez
+accepter,er,subjonctif présent,ils/elles,acceptent
+accepter,er,passé composé,je,ai accepté
+accepter,er,passé composé,tu,as accepté
+accepter,er,passé composé,il/elle/on,a accepté
+accepter,er,passé composé,nous,avons accepté
+accepter,er,passé composé,vous,avez accepté
+accepter,er,passé composé,ils/elles,ont accepté
+critiquer,er,présent,je,critique
+critiquer,er,présent,tu,critiques
+critiquer,er,présent,il/elle/on,critique
+critiquer,er,présent,nous,critiquons
+critiquer,er,présent,vous,critiquez
+critiquer,er,présent,ils/elles,critiquent
+critiquer,er,imparfait,je,critiquais
+critiquer,er,imparfait,tu,critiquais
+critiquer,er,imparfait,il/elle/on,critiquait
+critiquer,er,imparfait,nous,critiquions
+critiquer,er,imparfait,vous,critiquiez
+critiquer,er,imparfait,ils/elles,critiquaient
+critiquer,er,futur simple,je,critiquerai
+critiquer,er,futur simple,tu,critiqueras
+critiquer,er,futur simple,il/elle/on,critiquera
+critiquer,er,futur simple,nous,critiquerons
+critiquer,er,futur simple,vous,critiquerez
+critiquer,er,futur simple,ils/elles,critiqueront
+critiquer,er,conditionnel présent,je,critiquerais
+critiquer,er,conditionnel présent,tu,critiquerais
+critiquer,er,conditionnel présent,il/elle/on,critiquerait
+critiquer,er,conditionnel présent,nous,critiquerions
+critiquer,er,conditionnel présent,vous,critiqueriez
+critiquer,er,conditionnel présent,ils/elles,critiqueraient
+critiquer,er,subjonctif présent,je,critique
+critiquer,er,subjonctif présent,tu,critiques
+critiquer,er,subjonctif présent,il/elle/on,critique
+critiquer,er,subjonctif présent,nous,critiquions
+critiquer,er,subjonctif présent,vous,critiquiez
+critiquer,er,subjonctif présent,ils/elles,critiquent
+critiquer,er,passé composé,je,ai critiqué
+critiquer,er,passé composé,tu,as critiqué
+critiquer,er,passé composé,il/elle/on,a critiqué
+critiquer,er,passé composé,nous,avons critiqué
+critiquer,er,passé composé,vous,avez critiqué
+critiquer,er,passé composé,ils/elles,ont critiqué
+apprécier,er,présent,je,apprécie
+apprécier,er,présent,tu,apprécies
+apprécier,er,présent,il/elle/on,apprécie
+apprécier,er,présent,nous,apprécions
+apprécier,er,présent,vous,appréciez
+apprécier,er,présent,ils/elles,apprécient
+apprécier,er,imparfait,je,appréciais
+apprécier,er,imparfait,tu,appréciais
+apprécier,er,imparfait,il/elle/on,appréciait
+apprécier,er,imparfait,nous,appréciions
+apprécier,er,imparfait,vous,appréciiez
+apprécier,er,imparfait,ils/elles,appréciaient
+apprécier,er,futur simple,je,apprécierai
+apprécier,er,futur simple,tu,apprécieras
+apprécier,er,futur simple,il/elle/on,appréciera
+apprécier,er,futur simple,nous,apprécierons
+apprécier,er,futur simple,vous,apprécierez
+apprécier,er,futur simple,ils/elles,apprécieront
+apprécier,er,conditionnel présent,je,apprécierais
+apprécier,er,conditionnel présent,tu,apprécierais
+apprécier,er,conditionnel présent,il/elle/on,apprécierait
+apprécier,er,conditionnel présent,nous,apprécierions
+apprécier,er,conditionnel présent,vous,apprécieriez
+apprécier,er,conditionnel présent,ils/elles,apprécieraient
+apprécier,er,subjonctif présent,je,apprécie
+apprécier,er,subjonctif présent,tu,apprécies
+apprécier,er,subjonctif présent,il/elle/on,apprécie
+apprécier,er,subjonctif présent,nous,appréciions
+apprécier,er,subjonctif présent,vous,appréciiez
+apprécier,er,subjonctif présent,ils/elles,apprécient
+apprécier,er,passé composé,je,ai apprécié
+apprécier,er,passé composé,tu,as apprécié
+apprécier,er,passé composé,il/elle/on,a apprécié
+apprécier,er,passé composé,nous,avons apprécié
+apprécier,er,passé composé,vous,avez apprécié
+apprécier,er,passé composé,ils/elles,ont apprécié
+dépenser,er,présent,je,dépense
+dépenser,er,présent,tu,dépenses
+dépenser,er,présent,il/elle/on,dépense
+dépenser,er,présent,nous,dépensons
+dépenser,er,présent,vous,dépensez
+dépenser,er,présent,ils/elles,dépensent
+dépenser,er,imparfait,je,dépensais
+dépenser,er,imparfait,tu,dépensais
+dépenser,er,imparfait,il/elle/on,dépensait
+dépenser,er,imparfait,nous,dépensions
+dépenser,er,imparfait,vous,dépensiez
+dépenser,er,imparfait,ils/elles,dépensaient
+dépenser,er,futur simple,je,dépenserai
+dépenser,er,futur simple,tu,dépenseras
+dépenser,er,futur simple,il/elle/on,dépensera
+dépenser,er,futur simple,nous,dépenserons
+dépenser,er,futur simple,vous,dépenserez
+dépenser,er,futur simple,ils/elles,dépenseront
+dépenser,er,conditionnel présent,je,dépenserais
+dépenser,er,conditionnel présent,tu,dépenserais
+dépenser,er,conditionnel présent,il/elle/on,dépenserait
+dépenser,er,conditionnel présent,nous,dépenserions
+dépenser,er,conditionnel présent,vous,dépenseriez
+dépenser,er,conditionnel présent,ils/elles,dépenseraient
+dépenser,er,subjonctif présent,je,dépense
+dépenser,er,subjonctif présent,tu,dépenses
+dépenser,er,subjonctif présent,il/elle/on,dépense
+dépenser,er,subjonctif présent,nous,dépensions
+dépenser,er,subjonctif présent,vous,dépensiez
+dépenser,er,subjonctif présent,ils/elles,dépensent
+dépenser,er,passé composé,je,ai dépensé
+dépenser,er,passé composé,tu,as dépensé
+dépenser,er,passé composé,il/elle/on,a dépensé
+dépenser,er,passé composé,nous,avons dépensé
+dépenser,er,passé composé,vous,avez dépensé
+dépenser,er,passé composé,ils/elles,ont dépensé
+gagner,er,présent,je,gagne
+gagner,er,présent,tu,gagnes
+gagner,er,présent,il/elle/on,gagne
+gagner,er,présent,nous,gagnons
+gagner,er,présent,vous,gagnez
+gagner,er,présent,ils/elles,gagnent
+gagner,er,imparfait,je,gagnais
+gagner,er,imparfait,tu,gagnais
+gagner,er,imparfait,il/elle/on,gagnait
+gagner,er,imparfait,nous,gagnions
+gagner,er,imparfait,vous,gagniez
+gagner,er,imparfait,ils/elles,gagnaient
+gagner,er,futur simple,je,gagnerai
+gagner,er,futur simple,tu,gagneras
+gagner,er,futur simple,il/elle/on,gagnera
+gagner,er,futur simple,nous,gagnerons
+gagner,er,futur simple,vous,gagnerez
+gagner,er,futur simple,ils/elles,gagneront
+gagner,er,conditionnel présent,je,gagnerais
+gagner,er,conditionnel présent,tu,gagnerais
+gagner,er,conditionnel présent,il/elle/on,gagnerait
+gagner,er,conditionnel présent,nous,gagnerions
+gagner,er,conditionnel présent,vous,gagneriez
+gagner,er,conditionnel présent,ils/elles,gagneraient
+gagner,er,subjonctif présent,je,gagne
+gagner,er,subjonctif présent,tu,gagnes
+gagner,er,subjonctif présent,il/elle/on,gagne
+gagner,er,subjonctif présent,nous,gagnions
+gagner,er,subjonctif présent,vous,gagniez
+gagner,er,subjonctif présent,ils/elles,gagnent
+gagner,er,passé composé,je,ai gagné
+gagner,er,passé composé,tu,as gagné
+gagner,er,passé composé,il/elle/on,a gagné
+gagner,er,passé composé,nous,avons gagné
+gagner,er,passé composé,vous,avez gagné
+gagner,er,passé composé,ils/elles,ont gagné
+finir,ir,présent,je,finis
+finir,ir,présent,tu,finis
+finir,ir,présent,il/elle/on,finit
+finir,ir,présent,nous,finissons
+finir,ir,présent,vous,finissez
+finir,ir,présent,ils/elles,finissent
+finir,ir,imparfait,je,finissais
+finir,ir,imparfait,tu,finissais
+finir,ir,imparfait,il/elle/on,finissait
+finir,ir,imparfait,nous,finissions
+finir,ir,imparfait,vous,finissiez
+finir,ir,imparfait,ils/elles,finissaient
+finir,ir,futur simple,je,finirai
+finir,ir,futur simple,tu,finiras
+finir,ir,futur simple,il/elle/on,finira
+finir,ir,futur simple,nous,finirons
+finir,ir,futur simple,vous,finirez
+finir,ir,futur simple,ils/elles,finiront
+finir,ir,conditionnel présent,je,finirais
+finir,ir,conditionnel présent,tu,finirais
+finir,ir,conditionnel présent,il/elle/on,finirait
+finir,ir,conditionnel présent,nous,finirions
+finir,ir,conditionnel présent,vous,finiriez
+finir,ir,conditionnel présent,ils/elles,finiraient
+finir,ir,subjonctif présent,je,finisse
+finir,ir,subjonctif présent,tu,finisses
+finir,ir,subjonctif présent,il/elle/on,finisse
+finir,ir,subjonctif présent,nous,finissions
+finir,ir,subjonctif présent,vous,finissiez
+finir,ir,subjonctif présent,ils/elles,finissent
+finir,ir,passé composé,je,ai fini
+finir,ir,passé composé,tu,as fini
+finir,ir,passé composé,il/elle/on,a fini
+finir,ir,passé composé,nous,avons fini
+finir,ir,passé composé,vous,avez fini
+finir,ir,passé composé,ils/elles,ont fini
+choisir,ir,présent,je,choisis
+choisir,ir,présent,tu,choisis
+choisir,ir,présent,il/elle/on,choisit
+choisir,ir,présent,nous,choisissons
+choisir,ir,présent,vous,choisissez
+choisir,ir,présent,ils/elles,choisissent
+choisir,ir,imparfait,je,choisissais
+choisir,ir,imparfait,tu,choisissais
+choisir,ir,imparfait,il/elle/on,choisissait
+choisir,ir,imparfait,nous,choisissions
+choisir,ir,imparfait,vous,choisissiez
+choisir,ir,imparfait,ils/elles,choisissaient
+choisir,ir,futur simple,je,choisirai
+choisir,ir,futur simple,tu,choisiras
+choisir,ir,futur simple,il/elle/on,choisira
+choisir,ir,futur simple,nous,choisirons
+choisir,ir,futur simple,vous,choisirez
+choisir,ir,futur simple,ils/elles,choisiront
+choisir,ir,conditionnel présent,je,choisirais
+choisir,ir,conditionnel présent,tu,choisirais
+choisir,ir,conditionnel présent,il/elle/on,choisirait
+choisir,ir,conditionnel présent,nous,choisirions
+choisir,ir,conditionnel présent,vous,choisiriez
+choisir,ir,conditionnel présent,ils/elles,choisiraient
+choisir,ir,subjonctif présent,je,choisisse
+choisir,ir,subjonctif présent,tu,choisisses
+choisir,ir,subjonctif présent,il/elle/on,choisisse
+choisir,ir,subjonctif présent,nous,choisissions
+choisir,ir,subjonctif présent,vous,choisissiez
+choisir,ir,subjonctif présent,ils/elles,choisissent
+choisir,ir,passé composé,je,ai choisi
+choisir,ir,passé composé,tu,as choisi
+choisir,ir,passé composé,il/elle/on,a choisi
+choisir,ir,passé composé,nous,avons choisi
+choisir,ir,passé composé,vous,avez choisi
+choisir,ir,passé composé,ils/elles,ont choisi
+réussir,ir,présent,je,réussis
+réussir,ir,présent,tu,réussis
+réussir,ir,présent,il/elle/on,réussit
+réussir,ir,présent,nous,réussissons
+réussir,ir,présent,vous,réussissez
+réussir,ir,présent,ils/elles,réussissent
+réussir,ir,imparfait,je,réussissais
+réussir,ir,imparfait,tu,réussissais
+réussir,ir,imparfait,il/elle/on,réussissait
+réussir,ir,imparfait,nous,réussissions
+réussir,ir,imparfait,vous,réussissiez
+réussir,ir,imparfait,ils/elles,réussissaient
+réussir,ir,futur simple,je,réussirai
+réussir,ir,futur simple,tu,réussiras
+réussir,ir,futur simple,il/elle/on,réussira
+réussir,ir,futur simple,nous,réussirons
+réussir,ir,futur simple,vous,réussirez
+réussir,ir,futur simple,ils/elles,réussiront
+réussir,ir,conditionnel présent,je,réussirais
+réussir,ir,conditionnel présent,tu,réussirais
+réussir,ir,conditionnel présent,il/elle/on,réussirait
+réussir,ir,conditionnel présent,nous,réussirions
+réussir,ir,conditionnel présent,vous,réussiriez
+réussir,ir,conditionnel présent,ils/elles,réussiraient
+réussir,ir,subjonctif présent,je,réussisse
+réussir,ir,subjonctif présent,tu,réussisses
+réussir,ir,subjonctif présent,il/elle/on,réussisse
+réussir,ir,subjonctif présent,nous,réussissions
+réussir,ir,subjonctif présent,vous,réussissiez
+réussir,ir,subjonctif présent,ils/elles,réussissent
+réussir,ir,passé composé,je,ai réussi
+réussir,ir,passé composé,tu,as réussi
+réussir,ir,passé composé,il/elle/on,a réussi
+réussir,ir,passé composé,nous,avons réussi
+réussir,ir,passé composé,vous,avez réussi
+réussir,ir,passé composé,ils/elles,ont réussi
+réfléchir,ir,présent,je,réfléchis
+réfléchir,ir,présent,tu,réfléchis
+réfléchir,ir,présent,il/elle/on,réfléchit
+réfléchir,ir,présent,nous,réfléchissons
+réfléchir,ir,présent,vous,réfléchissez
+réfléchir,ir,présent,ils/elles,réfléchissent
+réfléchir,ir,imparfait,je,réfléchissais
+réfléchir,ir,imparfait,tu,réfléchissais
+réfléchir,ir,imparfait,il/elle/on,réfléchissait
+réfléchir,ir,imparfait,nous,réfléchissions
+réfléchir,ir,imparfait,vous,réfléchissiez
+réfléchir,ir,imparfait,ils/elles,réfléchissaient
+réfléchir,ir,futur simple,je,réfléchirai
+réfléchir,ir,futur simple,tu,réfléchiras
+réfléchir,ir,futur simple,il/elle/on,réfléchira
+réfléchir,ir,futur simple,nous,réfléchirons
+réfléchir,ir,futur simple,vous,réfléchirez
+réfléchir,ir,futur simple,ils/elles,réfléchiront
+réfléchir,ir,conditionnel présent,je,réfléchirais
+réfléchir,ir,conditionnel présent,tu,réfléchirais
+réfléchir,ir,conditionnel présent,il/elle/on,réfléchirait
+réfléchir,ir,conditionnel présent,nous,réfléchirions
+réfléchir,ir,conditionnel présent,vous,réfléchiriez
+réfléchir,ir,conditionnel présent,ils/elles,réfléchiraient
+réfléchir,ir,subjonctif présent,je,réfléchisse
+réfléchir,ir,subjonctif présent,tu,réfléchisses
+réfléchir,ir,subjonctif présent,il/elle/on,réfléchisse
+réfléchir,ir,subjonctif présent,nous,réfléchissions
+réfléchir,ir,subjonctif présent,vous,réfléchissiez
+réfléchir,ir,subjonctif présent,ils/elles,réfléchissent
+réfléchir,ir,passé composé,je,ai réfléchi
+réfléchir,ir,passé composé,tu,as réfléchi
+réfléchir,ir,passé composé,il/elle/on,a réfléchi
+réfléchir,ir,passé composé,nous,avons réfléchi
+réfléchir,ir,passé composé,vous,avez réfléchi
+réfléchir,ir,passé composé,ils/elles,ont réfléchi
+établir,ir,présent,je,établis
+établir,ir,présent,tu,établis
+établir,ir,présent,il/elle/on,établit
+établir,ir,présent,nous,établissons
+établir,ir,présent,vous,établissez
+établir,ir,présent,ils/elles,établissent
+établir,ir,imparfait,je,établissais
+établir,ir,imparfait,tu,établissais
+établir,ir,imparfait,il/elle/on,établissait
+établir,ir,imparfait,nous,établissions
+établir,ir,imparfait,vous,établissiez
+établir,ir,imparfait,ils/elles,établissaient
+établir,ir,futur simple,je,établirai
+établir,ir,futur simple,tu,établiras
+établir,ir,futur simple,il/elle/on,établira
+établir,ir,futur simple,nous,établirons
+établir,ir,futur simple,vous,établirez
+établir,ir,futur simple,ils/elles,établiront
+établir,ir,conditionnel présent,je,établirais
+établir,ir,conditionnel présent,tu,établirais
+établir,ir,conditionnel présent,il/elle/on,établirait
+établir,ir,conditionnel présent,nous,établirions
+établir,ir,conditionnel présent,vous,établiriez
+établir,ir,conditionnel présent,ils/elles,établiraient
+établir,ir,subjonctif présent,je,établisse
+établir,ir,subjonctif présent,tu,établisses
+établir,ir,subjonctif présent,il/elle/on,établisse
+établir,ir,subjonctif présent,nous,établissions
+établir,ir,subjonctif présent,vous,établissiez
+établir,ir,subjonctif présent,ils/elles,établissent
+établir,ir,passé composé,je,ai établi
+établir,ir,passé composé,tu,as établi
+établir,ir,passé composé,il/elle/on,a établi
+établir,ir,passé composé,nous,avons établi
+établir,ir,passé composé,vous,avez établi
+établir,ir,passé composé,ils/elles,ont établi
+agir,ir,présent,je,agis
+agir,ir,présent,tu,agis
+agir,ir,présent,il/elle/on,agit
+agir,ir,présent,nous,agissons
+agir,ir,présent,vous,agissez
+agir,ir,présent,ils/elles,agissent
+agir,ir,imparfait,je,agissais
+agir,ir,imparfait,tu,agissais
+agir,ir,imparfait,il/elle/on,agissait
+agir,ir,imparfait,nous,agissions
+agir,ir,imparfait,vous,agissiez
+agir,ir,imparfait,ils/elles,agissaient
+agir,ir,futur simple,je,agirai
+agir,ir,futur simple,tu,agiras
+agir,ir,futur simple,il/elle/on,agira
+agir,ir,futur simple,nous,agirons
+agir,ir,futur simple,vous,agirez
+agir,ir,futur simple,ils/elles,agiront
+agir,ir,conditionnel présent,je,agirais
+agir,ir,conditionnel présent,tu,agirais
+agir,ir,conditionnel présent,il/elle/on,agirait
+agir,ir,conditionnel présent,nous,agirions
+agir,ir,conditionnel présent,vous,agiriez
+agir,ir,conditionnel présent,ils/elles,agiraient
+agir,ir,subjonctif présent,je,agisse
+agir,ir,subjonctif présent,tu,agisses
+agir,ir,subjonctif présent,il/elle/on,agisse
+agir,ir,subjonctif présent,nous,agissions
+agir,ir,subjonctif présent,vous,agissiez
+agir,ir,subjonctif présent,ils/elles,agissent
+agir,ir,passé composé,je,ai agi
+agir,ir,passé composé,tu,as agi
+agir,ir,passé composé,il/elle/on,a agi
+agir,ir,passé composé,nous,avons agi
+agir,ir,passé composé,vous,avez agi
+agir,ir,passé composé,ils/elles,ont agi
+réagir,ir,présent,je,réagis
+réagir,ir,présent,tu,réagis
+réagir,ir,présent,il/elle/on,réagit
+réagir,ir,présent,nous,réagissons
+réagir,ir,présent,vous,réagissez
+réagir,ir,présent,ils/elles,réagissent
+réagir,ir,imparfait,je,réagissais
+réagir,ir,imparfait,tu,réagissais
+réagir,ir,imparfait,il/elle/on,réagissait
+réagir,ir,imparfait,nous,réagissions
+réagir,ir,imparfait,vous,réagissiez
+réagir,ir,imparfait,ils/elles,réagissaient
+réagir,ir,futur simple,je,réagirai
+réagir,ir,futur simple,tu,réagiras
+réagir,ir,futur simple,il/elle/on,réagira
+réagir,ir,futur simple,nous,réagirons
+réagir,ir,futur simple,vous,réagirez
+réagir,ir,futur simple,ils/elles,réagiront
+réagir,ir,conditionnel présent,je,réagirais
+réagir,ir,conditionnel présent,tu,réagirais
+réagir,ir,conditionnel présent,il/elle/on,réagirait
+réagir,ir,conditionnel présent,nous,réagirions
+réagir,ir,conditionnel présent,vous,réagiriez
+réagir,ir,conditionnel présent,ils/elles,réagiraient
+réagir,ir,subjonctif présent,je,réagisse
+réagir,ir,subjonctif présent,tu,réagisses
+réagir,ir,subjonctif présent,il/elle/on,réagisse
+réagir,ir,subjonctif présent,nous,réagissions
+réagir,ir,subjonctif présent,vous,réagissiez
+réagir,ir,subjonctif présent,ils/elles,réagissent
+réagir,ir,passé composé,je,ai réagi
+réagir,ir,passé composé,tu,as réagi
+réagir,ir,passé composé,il/elle/on,a réagi
+réagir,ir,passé composé,nous,avons réagi
+réagir,ir,passé composé,vous,avez réagi
+réagir,ir,passé composé,ils/elles,ont réagi
+nourrir,ir,présent,je,nourris
+nourrir,ir,présent,tu,nourris
+nourrir,ir,présent,il/elle/on,nourrit
+nourrir,ir,présent,nous,nourrissons
+nourrir,ir,présent,vous,nourrissez
+nourrir,ir,présent,ils/elles,nourrissent
+nourrir,ir,imparfait,je,nourrissais
+nourrir,ir,imparfait,tu,nourrissais
+nourrir,ir,imparfait,il/elle/on,nourrissait
+nourrir,ir,imparfait,nous,nourrissions
+nourrir,ir,imparfait,vous,nourrissiez
+nourrir,ir,imparfait,ils/elles,nourrissaient
+nourrir,ir,futur simple,je,nourrirai
+nourrir,ir,futur simple,tu,nourriras
+nourrir,ir,futur simple,il/elle/on,nourrira
+nourrir,ir,futur simple,nous,nourrirons
+nourrir,ir,futur simple,vous,nourrirez
+nourrir,ir,futur simple,ils/elles,nourriront
+nourrir,ir,conditionnel présent,je,nourrirais
+nourrir,ir,conditionnel présent,tu,nourrirais
+nourrir,ir,conditionnel présent,il/elle/on,nourrirait
+nourrir,ir,conditionnel présent,nous,nourririons
+nourrir,ir,conditionnel présent,vous,nourririez
+nourrir,ir,conditionnel présent,ils/elles,nourriraient
+nourrir,ir,subjonctif présent,je,nourrisse
+nourrir,ir,subjonctif présent,tu,nourrisses
+nourrir,ir,subjonctif présent,il/elle/on,nourrisse
+nourrir,ir,subjonctif présent,nous,nourrissions
+nourrir,ir,subjonctif présent,vous,nourrissiez
+nourrir,ir,subjonctif présent,ils/elles,nourrissent
+nourrir,ir,passé composé,je,ai nourri
+nourrir,ir,passé composé,tu,as nourri
+nourrir,ir,passé composé,il/elle/on,a nourri
+nourrir,ir,passé composé,nous,avons nourri
+nourrir,ir,passé composé,vous,avez nourri
+nourrir,ir,passé composé,ils/elles,ont nourri
+vendre,re,présent,je,vends
+vendre,re,présent,tu,vends
+vendre,re,présent,il/elle/on,vend
+vendre,re,présent,nous,vendons
+vendre,re,présent,vous,vendez
+vendre,re,présent,ils/elles,vendent
+vendre,re,imparfait,je,vendais
+vendre,re,imparfait,tu,vendais
+vendre,re,imparfait,il/elle/on,vendait
+vendre,re,imparfait,nous,vendions
+vendre,re,imparfait,vous,vendiez
+vendre,re,imparfait,ils/elles,vendaient
+vendre,re,futur simple,je,vendrai
+vendre,re,futur simple,tu,vendras
+vendre,re,futur simple,il/elle/on,vendra
+vendre,re,futur simple,nous,vendrons
+vendre,re,futur simple,vous,vendrez
+vendre,re,futur simple,ils/elles,vendront
+vendre,re,conditionnel présent,je,vendrais
+vendre,re,conditionnel présent,tu,vendrais
+vendre,re,conditionnel présent,il/elle/on,vendrait
+vendre,re,conditionnel présent,nous,vendrions
+vendre,re,conditionnel présent,vous,vendriez
+vendre,re,conditionnel présent,ils/elles,vendraient
+vendre,re,subjonctif présent,je,vende
+vendre,re,subjonctif présent,tu,vendes
+vendre,re,subjonctif présent,il/elle/on,vende
+vendre,re,subjonctif présent,nous,vendions
+vendre,re,subjonctif présent,vous,vendiez
+vendre,re,subjonctif présent,ils/elles,vendent
+vendre,re,passé composé,je,ai vendu
+vendre,re,passé composé,tu,as vendu
+vendre,re,passé composé,il/elle/on,a vendu
+vendre,re,passé composé,nous,avons vendu
+vendre,re,passé composé,vous,avez vendu
+vendre,re,passé composé,ils/elles,ont vendu
+attendre,re,présent,je,attends
+attendre,re,présent,tu,attends
+attendre,re,présent,il/elle/on,attend
+attendre,re,présent,nous,attendons
+attendre,re,présent,vous,attendez
+attendre,re,présent,ils/elles,attendent
+attendre,re,imparfait,je,attendais
+attendre,re,imparfait,tu,attendais
+attendre,re,imparfait,il/elle/on,attendait
+attendre,re,imparfait,nous,attendions
+attendre,re,imparfait,vous,attendiez
+attendre,re,imparfait,ils/elles,attendaient
+attendre,re,futur simple,je,attendrai
+attendre,re,futur simple,tu,attendras
+attendre,re,futur simple,il/elle/on,attendra
+attendre,re,futur simple,nous,attendrons
+attendre,re,futur simple,vous,attendrez
+attendre,re,futur simple,ils/elles,attendront
+attendre,re,conditionnel présent,je,attendrais
+attendre,re,conditionnel présent,tu,attendrais
+attendre,re,conditionnel présent,il/elle/on,attendrait
+attendre,re,conditionnel présent,nous,attendrions
+attendre,re,conditionnel présent,vous,attendriez
+attendre,re,conditionnel présent,ils/elles,attendraient
+attendre,re,subjonctif présent,je,attende
+attendre,re,subjonctif présent,tu,attendes
+attendre,re,subjonctif présent,il/elle/on,attende
+attendre,re,subjonctif présent,nous,attendions
+attendre,re,subjonctif présent,vous,attendiez
+attendre,re,subjonctif présent,ils/elles,attendent
+attendre,re,passé composé,je,ai attendu
+attendre,re,passé composé,tu,as attendu
+attendre,re,passé composé,il/elle/on,a attendu
+attendre,re,passé composé,nous,avons attendu
+attendre,re,passé composé,vous,avez attendu
+attendre,re,passé composé,ils/elles,ont attendu
+répondre,re,présent,je,réponds
+répondre,re,présent,tu,réponds
+répondre,re,présent,il/elle/on,répond
+répondre,re,présent,nous,répondons
+répondre,re,présent,vous,répondez
+répondre,re,présent,ils/elles,répondent
+répondre,re,imparfait,je,répondais
+répondre,re,imparfait,tu,répondais
+répondre,re,imparfait,il/elle/on,répondait
+répondre,re,imparfait,nous,répondions
+répondre,re,imparfait,vous,répondiez
+répondre,re,imparfait,ils/elles,répondaient
+répondre,re,futur simple,je,répondrai
+répondre,re,futur simple,tu,répondras
+répondre,re,futur simple,il/elle/on,répondra
+répondre,re,futur simple,nous,répondrons
+répondre,re,futur simple,vous,répondrez
+répondre,re,futur simple,ils/elles,répondront
+répondre,re,conditionnel présent,je,répondrais
+répondre,re,conditionnel présent,tu,répondrais
+répondre,re,conditionnel présent,il/elle/on,répondrait
+répondre,re,conditionnel présent,nous,répondrions
+répondre,re,conditionnel présent,vous,répondriez
+répondre,re,conditionnel présent,ils/elles,répondraient
+répondre,re,subjonctif présent,je,réponde
+répondre,re,subjonctif présent,tu,répondes
+répondre,re,subjonctif présent,il/elle/on,réponde
+répondre,re,subjonctif présent,nous,répondions
+répondre,re,subjonctif présent,vous,répondiez
+répondre,re,subjonctif présent,ils/elles,répondent
+répondre,re,passé composé,je,ai répondu
+répondre,re,passé composé,tu,as répondu
+répondre,re,passé composé,il/elle/on,a répondu
+répondre,re,passé composé,nous,avons répondu
+répondre,re,passé composé,vous,avez répondu
+répondre,re,passé composé,ils/elles,ont répondu
+perdre,re,présent,je,perds
+perdre,re,présent,tu,perds
+perdre,re,présent,il/elle/on,perd
+perdre,re,présent,nous,perdons
+perdre,re,présent,vous,perdez
+perdre,re,présent,ils/elles,perdent
+perdre,re,imparfait,je,perdais
+perdre,re,imparfait,tu,perdais
+perdre,re,imparfait,il/elle/on,perdait
+perdre,re,imparfait,nous,perdions
+perdre,re,imparfait,vous,perdiez
+perdre,re,imparfait,ils/elles,perdaient
+perdre,re,futur simple,je,perdrai
+perdre,re,futur simple,tu,perdras
+perdre,re,futur simple,il/elle/on,perdra
+perdre,re,futur simple,nous,perdrons
+perdre,re,futur simple,vous,perdrez
+perdre,re,futur simple,ils/elles,perdront
+perdre,re,conditionnel présent,je,perdrais
+perdre,re,conditionnel présent,tu,perdrais
+perdre,re,conditionnel présent,il/elle/on,perdrait
+perdre,re,conditionnel présent,nous,perdrions
+perdre,re,conditionnel présent,vous,perdriez
+perdre,re,conditionnel présent,ils/elles,perdraient
+perdre,re,subjonctif présent,je,perde
+perdre,re,subjonctif présent,tu,perdes
+perdre,re,subjonctif présent,il/elle/on,perde
+perdre,re,subjonctif présent,nous,perdions
+perdre,re,subjonctif présent,vous,perdiez
+perdre,re,subjonctif présent,ils/elles,perdent
+perdre,re,passé composé,je,ai perdu
+perdre,re,passé composé,tu,as perdu
+perdre,re,passé composé,il/elle/on,a perdu
+perdre,re,passé composé,nous,avons perdu
+perdre,re,passé composé,vous,avez perdu
+perdre,re,passé composé,ils/elles,ont perdu
+entendre,re,présent,je,entends
+entendre,re,présent,tu,entends
+entendre,re,présent,il/elle/on,entend
+entendre,re,présent,nous,entendons
+entendre,re,présent,vous,entendez
+entendre,re,présent,ils/elles,entendent
+entendre,re,imparfait,je,entendais
+entendre,re,imparfait,tu,entendais
+entendre,re,imparfait,il/elle/on,entendait
+entendre,re,imparfait,nous,entendions
+entendre,re,imparfait,vous,entendiez
+entendre,re,imparfait,ils/elles,entendaient
+entendre,re,futur simple,je,entendrai
+entendre,re,futur simple,tu,entendras
+entendre,re,futur simple,il/elle/on,entendra
+entendre,re,futur simple,nous,entendrons
+entendre,re,futur simple,vous,entendrez
+entendre,re,futur simple,ils/elles,entendront
+entendre,re,conditionnel présent,je,entendrais
+entendre,re,conditionnel présent,tu,entendrais
+entendre,re,conditionnel présent,il/elle/on,entendrait
+entendre,re,conditionnel présent,nous,entendrions
+entendre,re,conditionnel présent,vous,entendriez
+entendre,re,conditionnel présent,ils/elles,entendraient
+entendre,re,subjonctif présent,je,entende
+entendre,re,subjonctif présent,tu,entendes
+entendre,re,subjonctif présent,il/elle/on,entende
+entendre,re,subjonctif présent,nous,entendions
+entendre,re,subjonctif présent,vous,entendiez
+entendre,re,subjonctif présent,ils/elles,entendent
+entendre,re,passé composé,je,ai entendu
+entendre,re,passé composé,tu,as entendu
+entendre,re,passé composé,il/elle/on,a entendu
+entendre,re,passé composé,nous,avons entendu
+entendre,re,passé composé,vous,avez entendu
+entendre,re,passé composé,ils/elles,ont entendu
+descendre,re,présent,je,descends
+descendre,re,présent,tu,descends
+descendre,re,présent,il/elle/on,descend
+descendre,re,présent,nous,descendons
+descendre,re,présent,vous,descendez
+descendre,re,présent,ils/elles,descendent
+descendre,re,imparfait,je,descendais
+descendre,re,imparfait,tu,descendais
+descendre,re,imparfait,il/elle/on,descendait
+descendre,re,imparfait,nous,descendions
+descendre,re,imparfait,vous,descendiez
+descendre,re,imparfait,ils/elles,descendaient
+descendre,re,futur simple,je,descendrai
+descendre,re,futur simple,tu,descendras
+descendre,re,futur simple,il/elle/on,descendra
+descendre,re,futur simple,nous,descendrons
+descendre,re,futur simple,vous,descendrez
+descendre,re,futur simple,ils/elles,descendront
+descendre,re,conditionnel présent,je,descendrais
+descendre,re,conditionnel présent,tu,descendrais
+descendre,re,conditionnel présent,il/elle/on,descendrait
+descendre,re,conditionnel présent,nous,descendrions
+descendre,re,conditionnel présent,vous,descendriez
+descendre,re,conditionnel présent,ils/elles,descendraient
+descendre,re,subjonctif présent,je,descende
+descendre,re,subjonctif présent,tu,descendes
+descendre,re,subjonctif présent,il/elle/on,descende
+descendre,re,subjonctif présent,nous,descendions
+descendre,re,subjonctif présent,vous,descendiez
+descendre,re,subjonctif présent,ils/elles,descendent
+descendre,re,passé composé,je,suis descendu
+descendre,re,passé composé,tu,es descendu
+descendre,re,passé composé,il/elle/on,est descendu
+descendre,re,passé composé,nous,sommes descendu
+descendre,re,passé composé,vous,êtes descendu
+descendre,re,passé composé,ils/elles,sont descendu
+rendre,re,présent,je,rends
+rendre,re,présent,tu,rends
+rendre,re,présent,il/elle/on,rend
+rendre,re,présent,nous,rendons
+rendre,re,présent,vous,rendez
+rendre,re,présent,ils/elles,rendent
+rendre,re,imparfait,je,rendais
+rendre,re,imparfait,tu,rendais
+rendre,re,imparfait,il/elle/on,rendait
+rendre,re,imparfait,nous,rendions
+rendre,re,imparfait,vous,rendiez
+rendre,re,imparfait,ils/elles,rendaient
+rendre,re,futur simple,je,rendrai
+rendre,re,futur simple,tu,rendras
+rendre,re,futur simple,il/elle/on,rendra
+rendre,re,futur simple,nous,rendrons
+rendre,re,futur simple,vous,rendrez
+rendre,re,futur simple,ils/elles,rendront
+rendre,re,conditionnel présent,je,rendrais
+rendre,re,conditionnel présent,tu,rendrais
+rendre,re,conditionnel présent,il/elle/on,rendrait
+rendre,re,conditionnel présent,nous,rendrions
+rendre,re,conditionnel présent,vous,rendriez
+rendre,re,conditionnel présent,ils/elles,rendraient
+rendre,re,subjonctif présent,je,rende
+rendre,re,subjonctif présent,tu,rendes
+rendre,re,subjonctif présent,il/elle/on,rende
+rendre,re,subjonctif présent,nous,rendions
+rendre,re,subjonctif présent,vous,rendiez
+rendre,re,subjonctif présent,ils/elles,rendent
+rendre,re,passé composé,je,ai rendu
+rendre,re,passé composé,tu,as rendu
+rendre,re,passé composé,il/elle/on,a rendu
+rendre,re,passé composé,nous,avons rendu
+rendre,re,passé composé,vous,avez rendu
+rendre,re,passé composé,ils/elles,ont rendu
+défendre,re,présent,je,défends
+défendre,re,présent,tu,défends
+défendre,re,présent,il/elle/on,défend
+défendre,re,présent,nous,défendons
+défendre,re,présent,vous,défendez
+défendre,re,présent,ils/elles,défendent
+défendre,re,imparfait,je,défendais
+défendre,re,imparfait,tu,défendais
+défendre,re,imparfait,il/elle/on,défendait
+défendre,re,imparfait,nous,défendions
+défendre,re,imparfait,vous,défendiez
+défendre,re,imparfait,ils/elles,défendaient
+défendre,re,futur simple,je,défendrai
+défendre,re,futur simple,tu,défendras
+défendre,re,futur simple,il/elle/on,défendra
+défendre,re,futur simple,nous,défendrons
+défendre,re,futur simple,vous,défendrez
+défendre,re,futur simple,ils/elles,défendront
+défendre,re,conditionnel présent,je,défendrais
+défendre,re,conditionnel présent,tu,défendrais
+défendre,re,conditionnel présent,il/elle/on,défendrait
+défendre,re,conditionnel présent,nous,défendrions
+défendre,re,conditionnel présent,vous,défendriez
+défendre,re,conditionnel présent,ils/elles,défendraient
+défendre,re,subjonctif présent,je,défende
+défendre,re,subjonctif présent,tu,défendes
+défendre,re,subjonctif présent,il/elle/on,défende
+défendre,re,subjonctif présent,nous,défendions
+défendre,re,subjonctif présent,vous,défendiez
+défendre,re,subjonctif présent,ils/elles,défendent
+défendre,re,passé composé,je,ai défendu
+défendre,re,passé composé,tu,as défendu
+défendre,re,passé composé,il/elle/on,a défendu
+défendre,re,passé composé,nous,avons défendu
+défendre,re,passé composé,vous,avez défendu
+défendre,re,passé composé,ils/elles,ont défendu

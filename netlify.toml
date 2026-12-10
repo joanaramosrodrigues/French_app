@@ -1,0 +1,13 @@
+# Netlify builds and publishes the phone app (mobile/) on every push to the repository.
+[build]
+  publish = "mobile"
+  command = "python3 scripts/build_mobile_data.py && python3 scripts/bump_version.py"
+
+[build.environment]
+  PYTHON_VERSION = "3.11"
+
+# The service worker must never be cached by the browser, or phones would miss updates.
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"

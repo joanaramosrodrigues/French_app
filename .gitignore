@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Personal data from the old Streamlit version (your progress and texts): never published
+data/progress.csv
+data/writing_history.csv
+
+# Local tooling
+.claude/
+.netlify/
+*.zip
+
+# Local-only manual deploy settings (scripts/deploy.ps1)
+.netlify-site.json
